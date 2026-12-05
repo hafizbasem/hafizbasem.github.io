@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Royal MICE — OSINT İstihbarat & Excel CRM Paneli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">RM</div>
+        <div>
+          <h1>Royal MICE <span class="tag-gold">OSINT CRM</span></h1>
+          <p class="subtitle">İstanbul Odaklı Çapraz İstihbarat &amp; Satır-Satır B2B Karar Verici Merkezi</p>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist">
+        <button class="nav-tab active" data-tab="crm" role="tab">Excel + CRM Tablosu</button>
+        <button class="nav-tab" data-tab="osint" role="tab">18 Çapraz OSINT &amp; Dork Motoru</button>
+        <button class="nav-tab" data-tab="venues" role="tab">İstanbul Mekanları (Teyitli)</button>
+        <button class="nav-tab" data-tab="github" role="tab">GitHub &amp; Antigravity Motoru</button>
+      </nav>
+
+      <div class="top-actions">
+        <button id="btnAddLead" class="btn btn-gold">+ Yeni Firma Ekle</button>
+        <label class="btn btn-ghost file-btn" title="CSV veya JSON içe aktar">
+          İçe Aktar (CSV/JSON)
+          <input type="file" id="fileImport" accept=".json,.csv" hidden />
+        </label>
+        <button id="btnExportCsv" class="btn btn-emerald">Excel CSV İndir</button>
+        <button id="btnExportJson" class="btn btn-ghost">JSON Yedek</button>
+      </div>
+    </header>
+
+    <!-- KPI Strip -->
+    <section class="kpi-strip" id="kpiStrip">
+      <div class="kpi-card">
+        <span class="kpi-label">Toplam Firma</span>
+        <strong class="kpi-val" id="kpiTotal">0</strong>
+        <span class="kpi-sub" id="kpiTemplateNote">Şablon + Gerçek</span>
+      </div>
+      <div class="kpi-card highlight-gold">
+        <span class="kpi-label">Arap &amp; Körfez (P0)</span>
+        <strong class="kpi-val" id="kpiArab">0</strong>
+        <span class="kpi-sub">Ana rekabet avantajı</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Yabancı (P1) / TR (P2)</span>
+        <strong class="kpi-val" id="kpiForeignTr">0 / 0</strong>
+        <span class="kpi-sub">Orta ölçekli hedef</span>
+      </div>
+      <div class="kpi-card highlight-emerald">
+        <span class="kpi-label">Aktif WhatsApp Hattı</span>
+        <strong class="kpi-val" id="kpiWa">0</strong>
+        <span class="kpi-sub">Tek tık wa.me hazır</span>
+      </div>
+      <div class="kpi-card">
+        <span class="kpi-label">Sıcak Skor (75+)</span>
+        <strong class="kpi-val" id="kpiHot">0</strong>
+        <span class="kpi-sub">Yüksek dönüşüm adayı</span>
+      </div>
+    </section>
+
+    <!-- TAB 1: EXCEL + CRM GRID -->
+    <main class="tab-panel active" id="tab-crm">
+      <div class="toolbar">
+        <div class="search-wrap">
+          <input type="text" id="searchInput" placeholder="Firma, kişi, mekan (Hilton/Pullman), ülke, e-posta, WhatsApp veya kaynak ara..." />
+        </div>
+
+        <select id="filterSegment" title="Segment">
+          <option value="ALL">Tüm Segmentler</option>
+          <option value="P0-ARAP">P0 — Arap &amp; Körfez</option>
+          <option value="P1-YABANCI">P1 — Yabancı Bölgesel</option>
+          <option value="P2-TR">P2 — Türkiye Orta Ölçek</option>
+        </select>
+
+        <select id="filterStatus" title="Durum">
+          <option value="ALL">Tüm Durumlar</option>
+          <option value="Yeni Keşif">Yeni Keşif</option>
+          <option value="Doğrulandı">Doğrulandı</option>
+          <option value="WhatsApp Atıldı">WhatsApp Atıldı</option>
+          <option value="Mail Atıldı">Mail Atıldı</option>
+          <option value="Görüşmede">Görüşmede</option>
+          <option value="Teklif Verildi">Teklif Verildi</option>
+          <option value="Arşiv">Arşiv</option>
+        </select>
+
+        <label class="range-wrap" title="Minimum Fırsat Skoru">
+          <span>Min Skor: <strong id="minScoreVal">0</strong></span>
+          <input type="range" id="filterMinScore" min="0" max="95" step="5" value="0" />
+        </label>
+
+        <label class="check-pill">
+          <input type="checkbox" id="filterWaOnly" />
+          <span>Sadece WA Business</span>
+        </label>
+
+        <button id="btnClearTemplates" class="btn btn-danger-soft" title="Örnek şablon satırlarını temizle">Şablonları Temizle</button>
+        <button id="btnResetDemo" class="btn btn-ghost btn-sm" title="Varsayılan şablonları geri yükle">Sıfırla</button>
+      </div>
+
+      <!-- Excel Grid Container -->
+      <div class="grid-wrapper">
+        <table class="crm-grid" id="crmTable">
+          <thead>
+            <tr>
+              <th class="col-num">#</th>
+              <th class="sortable" data-sort="score">Skor ⇅</th>
+              <th class="sortable" data-sort="company">Firma Adı &amp; Ölçek ⇅</th>
+              <th class="sortable" data-sort="country">Ülke &amp; Dil ⇅</th>
+              <th class="sortable" data-sort="segment">Segment ⇅</th>
+              <th>Dikey / Sektör</th>
+              <th class="sortable" data-sort="eventTitle">İstanbul Etkinlik Kanıtı &amp; Mekan ⇅</th>
+              <th>Tekrar</th>
+              <th class="sortable" data-sort="contactName">İlgili Kişi &amp; Unvan ⇅</th>
+              <th>E-posta (MX)</th>
+              <th>WhatsApp Hattı</th>
+              <th>OSINT Kaynakları (2+)</th>
+              <th>Üretim / Teknik İhtiyaç</th>
+              <th class="sortable" data-sort="status">Durum ⇅</th>
+              <th>Satış Kancası &amp; İşlem</th>
+            </tr>
+          </thead>
+          <tbody id="crmBody"></tbody>
+        </table>
+      </div>
+      <div class="grid-footer">
+        <span id="visibleCountInfo">0 kayıt gösteriliyor</span>
+        <span>İpucu: Satırın herhangi bir yerine tıklayarak sağ tarafta <strong>360° İstihbarat &amp; Mesaj Çekmecesi</strong>ni açabilirsiniz. Değişiklikler tarayıcınızda otomatik kaydedilir.</span>
+      </div>
+    </main>
+
+    <!-- TAB 2: 18 OSINT METHODS & LIVE DORK LAUNCHER -->
+    <main class="tab-panel" id="tab-osint">
+      <div class="osint-launcher-bar">
+        <div>
+          <h2>Canlı Çapraz OSINT &amp; Dork Başlatıcı</h2>
+          <p>Aşağıya hedef bir <strong>mekan, sektör, şirket adı veya domain</strong> yazın; 18 yeraltı araştırma yöntemi için hazır sorgular tek tıkla açılsın.</p>
+        </div>
+        <div class="dork-inputs">
+          <input type="text" id="dorkTargetInput" placeholder="Örn: Hilton Bomonti, gayrimenkul, example.com" value="Hilton Bomonti" />
+          <input type="text" id="dorkCityInput" placeholder="Şehir" value="Istanbul" />
+        </div>
+      </div>
+
+      <div class="cards-grid" id="osintMethodsGrid"></div>
+    </main>
+
+    <!-- TAB 3: ISTANBUL VERIFIED VENUES -->
+    <main class="tab-panel" id="tab-venues">
+      <div class="osint-launcher-bar">
+        <div>
+          <h2>İstanbul Doğrulanmış Konferans, Fuar, Otel &amp; Gala Mekanları</h2>
+          <p>ICVB (icvb.org.tr) ve resmi tesis sitelerinden teyit edilmiş mekanlar. Herhangi bir mekanda <strong>"Dork Motorunda Ara"</strong> diyerek o mekanı kullanan firmaları tarayabilirsiniz.</p>
+        </div>
+        <div class="dork-inputs">
+          <input type="text" id="venueSearchInput" placeholder="Mekan, küme veya özellik ara (Örn: Bomonti, Boğaz, Fuar, Sarnıç)..." />
+        </div>
+      </div>
+      <div class="cards-grid" id="venuesGrid"></div>
+    </main>
+
+    <!-- TAB 4: GITHUB TOOLS, 10 AGENTS & ANTIGRAVITY BUILT-IN -->
+    <main class="tab-panel" id="tab-github">
+      <div class="section-head">
+        <h2>Google Antigravity Yerleşik Motoru, 10 Ajan &amp; Doğrulanmış GitHub Araçları</h2>
+        <p>Bu CRM paneli, Antigravity'nin yerleşik Workflow, Subagent, Tarayıcı, Zamanlanmış Otomasyon ve MCP araçlarıyla doğrudan entegre çalışacak şekilde tasarlanmıştır.</p>
+      </div>
+
+      <h3 class="subhead">Google Antigravity Built-in (Yerleşik) Özellikleri</h3>
+      <div class="cards-grid" id="antigravityGrid" style="margin-bottom:20px;"></div>
+
+      <h3 class="subhead">10 Ajanlı Eş Zamanlı Swarm Mimarisi</h3>
+      <div class="agents-pipeline" id="agentsPipeline"></div>
+      <h3 class="subhead">Doğrulanmış GitHub OSINT &amp; Lead Zenginleştirme Repoları</h3>
+      <div class="cards-grid" id="githubToolsGrid"></div>
+    </main>
+  </div>
+
+  <!-- 360° Intelligence Drawer -->
+  <aside class="drawer" id="detailDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <div>
+        <span class="drawer-eyebrow" id="drawerSegment">SEGMENT</span>
+        <h2 id="drawerCompany">Firma Adı</h2>
+      </div>
+      <button class="btn btn-ghost btn-sm" id="btnCloseDrawer">✕ Kapat</button>
+    </div>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <!-- Add Lead Modal -->
+  <div class="modal" id="leadModal" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3>Yeni Hedef Firma / Karar Verici Ekle</h3>
+        <button class="btn btn-ghost btn-sm" id="btnCloseModal">✕</button>
+      </div>
+      <form id="leadForm" class="modal-form">
+        <div class="form-grid">
+          <label>Firma Adı * <input required name="company" placeholder="Örn: Gulf Summit Group" /></label>
+          <label>Ülke / Şehir * <input required name="country" placeholder="Örn: BAE (Dubai)" /></label>
+          <label>Dil <input name="language" value="Arapça / İngilizce" /></label>
+          <label>Segment
+            <select name="segment">
+              <option value="P0-ARAP">P0 — Arap &amp; Körfez</option>
+              <option value="P1-YABANCI">P1 — Yabancı Bölgesel</option>
+              <option value="P2-TR">P2 — Türkiye Orta Ölçek</option>
+            </select>
+          </label>
+          <label>Dikey / Sektör <input name="vertical" placeholder="Örn: Gayrimenkul / Sağlık / Eğitim" /></label>
+          <label>Ölçek (Çalışan) <input name="companySize" placeholder="Örn: 45 çalışan" /></label>
+          <label>İstanbul Etkinlik Adı * <input required name="eventTitle" placeholder="Örn: Istanbul Investors Night" /></label>
+          <label>Tarih &amp; Mekan * <input required name="venue" placeholder="Örn: CVK Park Bosphorus (2026-09)" /></label>
+          <label>Tekrar Sıklığı <input name="frequency" value="Yılda 1-2x" /></label>
+          <label>Fırsat Skoru (0-100) <input type="number" name="score" min="0" max="100" value="80" /></label>
+          <label>İlgili Kişi Adı * <input required name="contactName" placeholder="Örn: Ahmed Al-Saud" /></label>
+          <label>Görev Unvanı <input name="contactTitle" placeholder="Örn: Events &amp; PR Manager" /></label>
+          <label>Doğrudan E-posta <input type="email" name="email" placeholder="ahmed@company.com" /></label>
+          <label>WhatsApp (E.164) <input name="whatsapp" placeholder="+971501234567" /></label>
+          <label>OSINT Kaynak Etiketi <input name="sourceLabel" placeholder="Örn: Meta Ad Library + Afiş OCR" /></label>
+          <label>Kanıt Linki (URL) <input name="sourceUrl" placeholder="https://..." /></label>
+        </div>
+        <label class="full">Teknik Prodüksiyon İhtiyacı <input name="productionNeed" placeholder="LED sahne, AR-TR simultane, otel ve VIP transfer" /></label>
+        <label class="full">Satış Açılış Kancası (TR / AR / EN) <textarea name="hookTr" rows="2" placeholder="Geçen yılki etkinlikte tespit edilen fırsat ve teklif açısı..."></textarea></label>
+        <div class="modal-actions">
+          <button type="button" class="btn btn-ghost" id="btnCancelModal">İptal</button>
+          <button type="submit" class="btn btn-gold">CRM Tablosuna Kaydet</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
