@@ -29,7 +29,9 @@
     "hookAr": "السلام عليكم فريق Seredo Global، تابعنا إعلانكم لمعرض العقارات السعودي في فندق Elite World Grand إسطنبول (28–30 أبريل 2027). بصفتنا شركة عربية في إسطنبول متخصصة في تجهيز المعارض والأجنحة وشاشات LED واللوجستيات الفندقية، يسعدنا أن نكون شريككم المحلي للتنفيذ.",
     "hookTr": "28–30 Nisan 2027'de Elite World Grand İstanbul'a fuar getiren Suudi firma! Doğrudan +966 50 789 0958 Suudi WhatsApp hattı mevcut — Royal MICE için 10/10 fırsat.",
     "status": "Doğrulandı",
-    "notes": "Suudi WhatsApp: +966 50 789 0958 | MX: Google Workspace + Hostinger doğrulandı."
+    "notes": "Suudi WhatsApp: +966 50 789 0958 | MX: Google Workspace + Hostinger doğrulandı.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-026",
@@ -65,7 +67,9 @@
     "hookAr": "السلام عليكم فريق JNR، نبارك لكم إطلاق النسخة الثالثة من معرض العقارات الفاخرة في WOW Istanbul (16–17 ديسمبر). بصفتنا شركة عربية في إسطنبول متخصصة في تجهيز المؤتمرات والفعاليات العقارية للوفود الخليجية، يسعدنا دعمكم تقنياً ولوجستياً في إسطنبول.",
     "hookTr": "10 gün sonra (16–17 Aralık) WOW Hotel'de Körfez yatırımcılı emlak zirvesi yapıyorlar! Doğrudan +90 532 695 13 90 WhatsApp hattına yazılabilir.",
     "status": "Doğrulandı",
-    "notes": "Tel: +90 212 219 94 95 | Mobil/WA: +90 532 695 13 90 | MX doğrulandı."
+    "notes": "Tel: +90 212 219 94 95 | Mobil/WA: +90 532 695 13 90 | MX doğrulandı.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-001",
@@ -105,7 +109,47 @@
     "hookAr": "السلام عليكم فريق Discovery Tools، تابعنا إعلانكم لمؤتمر التحول المؤسسي (26–28 ديسمبر في إسطنبول) وسلسلة مؤتمراتكم في تركيا. بصفتنا شركة عربية متخصصة في تنظيم وتجهيز المؤتمرات في إسطنبول (شاشات LED، صوت وإضاءة، ترجمة فورية، وحجوزات الفنادق)، يسعدنا التعاون معكم كشريك تنفيذ متكامل.",
     "hookTr": "26–28 Aralık 2026 zirveleri için aktif Arapça Meta reklamı çıkıyorlar + sitede 12+ Türkiye konferansı var. Doğrudan Arapça WhatsApp ile teknik prodüksiyon ortaklığı teklif et.",
     "status": "Doğrulandı",
-    "notes": "Alternatif mailler: Training@DiscoveryTools.org, DiscoveryTools.tr@gmail.com | MX: Microsoft 365 doğrulandı."
+    "notes": "Alternatif mailler: Training@DiscoveryTools.org, DiscoveryTools.tr@gmail.com | MX: Microsoft 365 doğrulandı.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
+  },
+  {
+    "id": "real-067",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 96,
+    "company": "EAK Digital (Istanbul Blockchain Week)",
+    "country": "BAE (Dubai Merkezli + İstanbul Levent Ofisi)",
+    "language": "İngilizce / Türkçe",
+    "segment": "P0-ARAP",
+    "vertical": "Web3, Kripto & Blockchain Zirvesi",
+    "companySize": "Orta Ölçekli Dubai/Global Ajans",
+    "eventTitle": "Istanbul Blockchain Week (2022–2026 Yıllık Seri)",
+    "eventDate": "2–3 Haziran 2026 (2022–2026 Her Yıl)",
+    "venue": "Hilton Istanbul Bomonti Hotel & Conference Center",
+    "whyTurkey": "Dubai merkezli ajans İstanbul'u 'Avrupa'nın en hızlı büyüyen Web3 pazarına stratejik kapı' olarak tanımlıyor; Levent Kolektif House'ta yerel ofis açtılar.",
+    "frequency": "Yılda 1x (5 Yıllık Seri)",
+    "contactName": "EAK Digital / IBW Ekibi",
+    "contactTitle": "Events & Production Team",
+    "email": "contact@istanbulblockchainweek.com",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "Istanbul Blockchain Week",
+        "url": "https://istanbulblockchainweek.com/"
+      },
+      {
+        "label": "EAK Digital",
+        "url": "https://eakdigital.com"
+      }
+    ],
+    "productionNeed": "Hilton Bomonti ana sahne dev LED duvarlar, yan etkinlik partileri, sponsor stantları ve ses-ışık",
+    "hookAr": "Hello EAK Digital Team, following Istanbul Blockchain Week at Hilton Bomonti, Royal MICE offers local high-res P1.9–P2.6 LED walls, stage/decor, and VIP side-event logistics directly in Istanbul.",
+    "hookTr": "Dubai merkezli şirket her yıl Hilton Bomonti'de büyük etkinlik yapıyor! Google Workspace MX doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "MX: Google Workspace doğrulandı."
   },
   {
     "id": "real-041",
@@ -141,7 +185,85 @@
     "hookAr": "السلام عليكم أستاذ صبوحي العطار، نتابع جهودكم المميزة في قمم التعاون التركي العربي ومعارض Turab Expo في إسطنبول، ويسعدنا في Royal MICE دعمكم بالتجهيز التقني وشاشات LED والترجمة الفورية والخدمات الفندقية.",
     "hookTr": "Başkan Sabuhi Attar, info@turabexpo.com ve WhatsApp +90 553 833 74 84 / +90 533 736 30 90 doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Alternatif mail: info@turabexpo.com | GSM: +90 533 736 30 90 | WA: +90 553 833 74 84."
+    "notes": "Alternatif mail: info@turabexpo.com | GSM: +90 533 736 30 90 | WA: +90 553 833 74 84.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
+  },
+  {
+    "id": "real-068",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 95,
+    "company": "AlBaraka Forum for Islamic Economy",
+    "country": "BAE / Bahreyn / Suudi (Uluslararası İslami Ekonomi)",
+    "language": "Arapça / İngilizce / Türkçe",
+    "segment": "P0-ARAP",
+    "vertical": "İslami Ekonomi, Bankacılık & Yatırım Zirvesi",
+    "companySize": "Orta Ölçekli Uluslararası Forum Kurumu",
+    "eventTitle": "1st, 2nd & 3rd AlBaraka Global Islamic Economy Summit",
+    "eventDate": "Mayıs 2024, 2025 & 2026 (3 Yıl Üst Üste)",
+    "venue": "İstanbul, Türkiye",
+    "whyTurkey": "Türkiye'yi küresel İslami finans ve katılım ekonomisinin merkezi olarak konumlandırıp her yıl Mayıs'ta İstanbul'da Arap/uluslararası zirve yapıyor.",
+    "frequency": "Yılda 1x (2024–2026)",
+    "contactName": "AlBaraka Forum Medya & İletişim",
+    "contactTitle": "Forum Operations & Media",
+    "email": "info@albaraka.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "3rd Istanbul Summit 2026",
+        "url": "https://3rd-istanbul-summit.albaraka.site/"
+      },
+      {
+        "label": "AlBaraka Forum",
+        "url": "https://forum.albaraka.site/"
+      }
+    ],
+    "productionNeed": "VIP Körfez/Arap protokol salonu, P2.6 LED sahne, AR-EN-TR simultane kabinleri ve otel lojistiği",
+    "hookAr": "السلام عليكم فريق منتدى البركة للاقتصاد الإسلامي، نبارك لكم استمرار قمة البركة السنوية في إسطنبول (2024–2026). يسعدنا في Royal MICE دعمكم بالتجهيز التقني وشاشات LED والترجمة الفورية والضيافة الفندقية لنسخة 2027.",
+    "hookTr": "2024, 2025 ve 2026'da üst üste İstanbul zirvesi yapmış dev olmayan en kritik Arap finans forumlarından biri. MX: Microsoft 365.",
+    "status": "Doğrulandı",
+    "notes": "Alternatif mail: media@albaraka.org | MX: Microsoft 365."
+  },
+  {
+    "id": "real-069",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 94,
+    "company": "Iktissad Events (Al-Iktissad Wal-Aamal Group)",
+    "country": "Lübnan / BAE (Arap Dünyası Lider Konferans Grubu)",
+    "language": "Arapça / İngilizce",
+    "segment": "P0-ARAP",
+    "vertical": "Türk-Arap Ekonomi & Yatırım Forumu",
+    "companySize": "Orta Ölçekli Bölgesel Zirve Organizatörü",
+    "eventTitle": "15th Turkish-Arab Economic Cooperation Forum (TAF 2024)",
+    "eventDate": "17 Ekim 2024 (15 Edisyonluk Seri)",
+    "venue": "Four Seasons Hotel, İstanbul",
+    "whyTurkey": "Arap Birliği Genel Sekreteri ve Körfez bakan/yatırımcılarını Türk iş dünyasıyla Four Seasons İstanbul'da buluşturan köprü forum.",
+    "frequency": "Tekrarlayan Seri (15. Edisyon)",
+    "contactName": "Iktissad Forums Ekibi",
+    "contactTitle": "Forums & Operations",
+    "email": "forums@iktissad.com",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "Iktissad Events İletişim",
+        "url": "https://www.iktissadevents.com/contact/"
+      },
+      {
+        "label": "Asharq Al-Awsat Raporu",
+        "url": "https://english.aawsat.com/"
+      }
+    ],
+    "productionNeed": "Four Seasons/Boğaz otellerinde sahne LED, AR-EN-TR simultane, VIP protokol ve medya prodüksiyonu",
+    "hookAr": "السلام عليكم فريق Iktissad Events، نتابع منتدى التعاون الاقتصادي التركي العربي في إسطنبول، ويسعدنا أن نكون شريككم المحلي في إسطنبول لتجهيز القاعات وشاشات LED والترجمة الفورية واللوجستيات الفندقية.",
+    "hookTr": "Lübnan/BAE merkezli Arap konferans grubu! Four Seasons'ta TAF düzenliyorlar. MX: Google Workspace.",
+    "status": "Doğrulandı",
+    "notes": "MX: smtp.google.com doğrulandı."
   },
   {
     "id": "real-027",
@@ -173,7 +295,9 @@
     "hookAr": "السلام عليكم فريق منتدى الشرق، نهنئكم بنجاح مؤتمركم السنوي (أوان الشرق) في إسطنبول. بصفتنا شركة عربية متخصصة في تنظيم وتجهيز المؤتمرات في إسطنبول (شاشات LED، الترجمة الفورية، الصوت والإضاءة، وحجوزات الفنادق)، يسعدنا أن نكون شريككم التنفيذي في مؤتمراتكم القادمة.",
     "hookTr": "İstanbul'un en köklü Arap/MENA forumlarından biri — 2027 konferans ve çalıştayları için forum@sharqforum.org üzerinden teklif iletilebilir.",
     "status": "Doğrulandı",
-    "notes": "E-posta 2: info@sharqforum.org | Tel: +90 212 603 18 15 (Yenibosna Vizyon Park) | MX: Google Workspace."
+    "notes": "E-posta 2: info@sharqforum.org | Tel: +90 212 603 18 15 (Yenibosna Vizyon Park) | MX: Google Workspace.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-042",
@@ -209,7 +333,47 @@
     "hookAr": "السلام عليكم أستاذ سامي / أستاذة رنا في Invitexpo، نتابع حملاتكم النشطة في الخليج لجلب العارضين والزوار إلى معارض إسطنبول. يمكننا في Royal MICE أن نكون شريككم لتجهيز الأجنحة، الفنادق، التنقلات والفعاليات الجانبية للوفود العربية.",
     "hookTr": "BAE ve Suudi Arabistan'a aktif Arapça fuar reklamı çıkıyorlar — getirdikleri her heyet için Royal MICE otel/stant/gala ortağı olabilir.",
     "status": "Doğrulandı",
-    "notes": "Diğer mailler: rana@invitexpo.com, pariya@invitexpo.com, info@invitexpo.com | Hatlar: +90 555 162 82 81, +90 501 260 55 90 | MX: Google Workspace."
+    "notes": "Diğer mailler: rana@invitexpo.com, pariya@invitexpo.com, info@invitexpo.com | Hatlar: +90 555 162 82 81, +90 501 260 55 90 | MX: Google Workspace.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
+  },
+  {
+    "id": "real-070",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 93,
+    "company": "WCAworld (18th WCA Projects Annual Conference)",
+    "country": "ABD / Birleşik Krallık / Tayland (Global Lojistik Ağı)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Küresel Lojistik & Proje Kargo Konferansı",
+    "companySize": "Global Üye Ağı Yönetimi",
+    "eventTitle": "18th WCA Projects Annual Conference 2026",
+    "eventDate": "11–13 Haziran 2026",
+    "venue": "Hilton Istanbul Bomonti Hotel & Conference Center",
+    "whyTurkey": "Yüzlerce uluslararası lojistik firmasını 1-on-1 B2B toplantılar ve sponsor resepsiyonları için vize kolaylığı + Avrupa-Asya konumuyla Hilton Bomonti'de topluyor.",
+    "frequency": "Yıllık Küresel Rotasyon (2026 İstanbul)",
+    "contactName": "Dan March (CEO) / Mark Mairowitz (EVP) / Erwin Van Der Genugten",
+    "contactTitle": "CEO / EVP / GM WCA Projects",
+    "email": "mark@wcaworld.com",
+    "emailVerified": true,
+    "whatsapp": "+447921038568",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "WCA Projects 2026 Resmi Sayfa",
+        "url": "https://conferences.wcaworld.com/WCAProjects2026/info/"
+      },
+      {
+        "label": "WCA Ekip Rehberi",
+        "url": "https://www.wcaworld.com/Contact/Staff"
+      }
+    ],
+    "productionNeed": "1-on-1 B2B masa kurulumu, sponsor booth/stant, gala akşam yemeği sahne LED ve kayıt desk",
+    "hookAr": "Hello Mark & Erwin, following WCA Projects 2026 at Hilton Istanbul Bomonti, Royal MICE provides turnkey 1-on-1 networking hall setup, sponsor booths, LED stages, and gala logistics for any upcoming WCA regional meetings in Türkiye.",
+    "hookTr": "CEO Dan March (+44 7921 038 568) ve EVP Mark Mairowitz (mark@wcaworld.com, +1 702 378 9718) doğrudan doğrulandı! MX: Microsoft 365.",
+    "status": "Doğrulandı",
+    "notes": "Tel HQ: +1 954 973 5537 | Genel: info@wcaworld.com | MX: Microsoft 365."
   },
   {
     "id": "real-028",
@@ -241,7 +405,9 @@
     "hookAr": "السلام عليكم فريق مؤسسة المشرق للإعلام، تابعنا نجاح النسخة الثانية من مؤتمركم في إسطنبول. يسعدنا في Royal MICE تقديم خدماتنا المتكاملة (شاشات LED، صوت وإضاءة، تصوير، وإدارة الفعاليات) لنسختكم الثالثة القادمة.",
     "hookTr": "İstanbul'da 2. edisyonunu yapan Arap medya kurumu; doğrudan +90 507 873 20 44 hattı ve info@mashriqforum.com mevcut.",
     "status": "Doğrulandı",
-    "notes": "Mobil/WA adayı: +90 507 873 20 44 | MX doğrulandı."
+    "notes": "Mobil/WA adayı: +90 507 873 20 44 | MX doğrulandı.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-043",
@@ -277,7 +443,47 @@
     "hookAr": "السلام عليكم أستاذ محمد عصمت، نرحب بكم في إسطنبول خلال معرض WorldFood (15–18 ديسمبر، جناح 2171D). نحن في Royal MICE شركة عربية في إسطنبول نقدم خدمات الفعاليات الجانبية، الترجمة، التصوير، والفنادق للعارضين العرب.",
     "hookTr": "9 gün sonra İFM'de stant açacak Mısırlı firmanın GM'i (Mohamed Essmat) ve Pazarlama hattı (+201142949292) doğrudan doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Mailler: Marketing@elmarwafoods.com, export@elmarwafoods.com | Pazarlama: +201142949292 | İhracat: +201009518888 | MX: Microsoft 365."
+    "notes": "Mailler: Marketing@elmarwafoods.com, export@elmarwafoods.com | Pazarlama: +201142949292 | İhracat: +201009518888 | MX: Microsoft 365.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
+  },
+  {
+    "id": "real-071",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 92,
+    "company": "«CHOCO-ARS» LLC / Shirin (WorldFood 2026 Azerbaijan)",
+    "country": "Azerbaycan",
+    "language": "Azerbaycan Türkçesi / Türkçe / Rusça",
+    "segment": "P1-YABANCI",
+    "vertical": "Gıda & Şekerleme (WorldFood İstanbul Katılımcısı)",
+    "companySize": "Orta Ölçekli Azerbaycan Üreticisi",
+    "eventTitle": "WorldFood İstanbul 2026 (Hall 6, Stand 6232)",
+    "eventDate": "15–18 Aralık 2026 (9 Gün Sonra İstanbul'da!)",
+    "venue": "İstanbul Fuar Merkezi (İFM)",
+    "whyTurkey": "Azerbaycan'dan Türkiye ve bölge pazarlarına ihracat açılımı için İFM'de stant açıp alıcı buluşmaları yapıyorlar.",
+    "frequency": "Yıllık Fuar Katılımı",
+    "contactName": "Shirin Export & Marketing",
+    "contactTitle": "International Trade",
+    "email": "info@shirin.az",
+    "emailVerified": true,
+    "whatsapp": "+994709906663",
+    "waBusiness": true,
+    "sources": [
+      {
+        "label": "WorldFood 2026 Profili",
+        "url": "https://worldfood-istanbul.com/en/exhibitor-356448-2026.info"
+      },
+      {
+        "label": "Shirin İletişim & WhatsApp",
+        "url": "https://www.shirin.az/elaqe"
+      }
+    ],
+    "productionNeed": "15–18 Aralık fuar haftası stant video/fotoğraf çekimi, distribütör akşam yemeği ve otel konaklama",
+    "hookAr": "Salam, 15–18 dekabr WorldFood İstanbul sərgisindəki stendiniz (Hall 6, 6232) üçün stend media çəkilişi, otel və müştəri görüşü təşkilatında Royal MICE olaraq dəstək verə bilərik.",
+    "hookTr": "Resmi sitede doğrudan wa.me/+994709906663 WhatsApp linki var! 9 gün sonra İFM'deler.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +994 99 887 0 888 | WA: https://wa.me/+994709906663 | MX doğrulandı."
   },
   {
     "id": "real-002",
@@ -309,7 +515,9 @@
     "hookAr": "السلام عليكم، شاهدنا إعلانكم للقاء منصة الحوار الوطني في إسطنبول (12 ديسمبر). نحن في Royal MICE شركة عربية متخصصة في تجهيز المؤتمرات في إسطنبول (صوت وإضاءة، شاشات LED، وتصوير احترافي) ويسعدنا تقديم دعمنا لفعالياتكم القادمة.",
     "hookTr": "Meta Ad Library Arapça aramasında doğrudan 00905315946874 numarasıyla reklam veren aktif İstanbul organizatörü.",
     "status": "Doğrulandı",
-    "notes": "WhatsApp numarası doğrudan reklam metninden alındı: 00905315946874."
+    "notes": "WhatsApp numarası doğrudan reklam metninden alındı: 00905315946874.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-029",
@@ -341,7 +549,9 @@
     "hookAr": "السلام عليكم أمانة الندوة في مؤسسة إسطنبول للعلوم والثقافة، نبارك لكم نجاح الندوة الثالثة عشرة في AKM وفندق بولمان. نحن في Royal MICE نقدم تجهيز المؤتمرات والترجمة الفورية وحجوزات الفنادق لفعالياتكم القادمة.",
     "hookTr": "AKM + Pullman Hotel kullanıyorlar; doğrudan WhatsApp +90 552 533 62 72 ve symposium@iikv.org doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "WhatsApp 1: +90 552 533 62 72 | WhatsApp 2: +90 552 582 61 91 | Tel: +90 212 527 81 81 | E-posta 2: iikv@iikv.org."
+    "notes": "WhatsApp 1: +90 552 533 62 72 | WhatsApp 2: +90 552 582 61 91 | Tel: +90 212 527 81 81 | E-posta 2: iikv@iikv.org.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-044",
@@ -377,7 +587,9 @@
     "hookAr": "السلام عليكم فريق العطار (الأردن)، أهلاً بكم في إسطنبول لمعرض WorldFood (15–18 ديسمبر، جناح 3121). يسعدنا في Royal MICE تقديم خدمات التغطية الإعلامية والترجمة وتنظيم لقاءات العملاء والفنادق في إسطنبول.",
     "hookTr": "Resmi sitede doğrudan wa.me/00962779553388 linki var — 15 Aralık öncesi İstanbul desteği için hemen yazılabilir.",
     "status": "Doğrulandı",
-    "notes": "Diğer mail: Info.jo@al-attar.net | MX doğrulandı."
+    "notes": "Diğer mail: Info.jo@al-attar.net | MX doğrulandı.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-003",
@@ -413,7 +625,9 @@
     "hookAr": "Merhaba, 10–11 Aralık Çırağan Sarayı'ndaki 10. İstanbul Ekonomi Zirvesi'ni ve Arapça dahil çok dilli yapınızı takip ediyoruz. Royal MICE olarak özellikle Arap delegasyon lojistiği, simultane ve teknik sahne/LED çözümlerinde partnerlik kurmak isteriz.",
     "hookTr": "Sitede doğrudan api.whatsapp.com/send?phone=905494676646 + mobil +90 542 467 66 82 mevcut. Arapça heyet köprüsü önerilebilir.",
     "status": "Doğrulandı",
-    "notes": "Alternatif: +90 542 467 66 82, +90 216 668 81 81, info@coolreklam.com.tr | MX doğrulandı."
+    "notes": "Alternatif: +90 542 467 66 82, +90 216 668 81 81, info@coolreklam.com.tr | MX doğrulandı.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-045",
@@ -449,7 +663,43 @@
     "hookAr": "السلام عليكم فريق Fregento (السعودية)، نرحب بكم في إسطنبول بمناسبة مشاركتكم في معرض WorldFood (جناح 4334). نحن في Royal MICE فريق عربي في إسطنبول نساعدكم في الفعاليات الجانبية، التصوير، الترجمة وحجوزات الفنادق.",
     "hookTr": "Doğrudan +966 54 286 9534 Suudi WhatsApp linki mevcut; 15 Aralık'ta İFM Hall 4'te olacaklar.",
     "status": "Doğrulandı",
-    "notes": "WhatsApp: https://wa.me/966542869534."
+    "notes": "WhatsApp: https://wa.me/966542869534.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
+  },
+  {
+    "id": "real-072",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 90,
+    "company": "Arab–Turkish Media Dialogue Forum (الملتقى العربي التركي)",
+    "country": "Arap / Türkiye Ortak Medya Platformu",
+    "language": "Arapça / Türkçe",
+    "segment": "P0-ARAP",
+    "vertical": "Arap–Türk Medya & İletişim Forumu",
+    "companySize": "Orta Ölçekli Medya Zirvesi",
+    "eventTitle": "الملتقى العربي التركي للحوار الإعلامي",
+    "eventDate": "2024–2026 Dönemi",
+    "venue": "İstanbul",
+    "whyTurkey": "Arap dünyasından gazeteci, medya yöneticisi ve kurumları Türk muadilleriyle İstanbul'da bir araya getiriyor.",
+    "frequency": "Dönemsel Forum",
+    "contactName": "PR Manager (Mashriq / ISIM Ekibi)",
+    "contactTitle": "PR & Coordination",
+    "email": "pr.manager@mashriqforum.com",
+    "emailVerified": true,
+    "whatsapp": "+905078732044",
+    "waBusiness": true,
+    "sources": [
+      {
+        "label": "ISIM Summit Portalı",
+        "url": "https://isimsummit.com/"
+      }
+    ],
+    "productionNeed": "Canlı yayın/kamera prodüksiyonu, P2.6 LED sahne, AR-TR simultane kabinleri ve otel lojistiği",
+    "hookAr": "السلام عليكم فريق الملتقى العربي التركي للحوار الإعلامي، يسعدنا في Royal MICE تقديم حلولنا المتكاملة في إسطنبول (شاشات LED، ترجمة فورية، وتجهيز القاعات) لفعالياتكم القادمة.",
+    "hookTr": "Doğrudan pr.manager@mashriqforum.com ve +90 507 873 20 44 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +905078732044 | MX doğrulandı."
   },
   {
     "id": "real-030",
@@ -481,7 +731,81 @@
     "hookAr": "Hello United Property Expo Team, we noticed your 64th edition at InterContinental Istanbul. As an Istanbul-based MICE & Exhibition Stand company, we can handle booth construction, LED screens, and hotel logistics for your 2027 Istanbul shows.",
     "hookTr": "InterContinental Taksim'de düzenli yabancı gayrimenkul fuarı yapıyorlar; doğrudan WhatsApp +90 536 810 68 98 doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Satış: Azamat Temirov & Abdulrakhman Khamidolla | pr@unitedpropertyexpo.com | WA: +90 536 810 68 98."
+    "notes": "Satış: Azamat Temirov & Abdulrakhman Khamidolla | pr@unitedpropertyexpo.com | WA: +90 536 810 68 98.",
+    "whyTurkey": "Avrupa–Asya–MENA ortak buluşma üssü, güçlü 5★ kongre otelleri ve rekabetçi etkinlik maliyeti.",
+    "isForeign5Y": true
+  },
+  {
+    "id": "real-073",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 89,
+    "company": "European Haemophilia Consortium (EHC)",
+    "country": "Belçika (Brüksel)",
+    "language": "İngilizce / Rusça",
+    "segment": "P1-YABANCI",
+    "vertical": "Avrupa Medikal & Hasta Derneği Konferansı",
+    "companySize": "Brüksel Merkezli Avrupa STK'sı (49 Ülke)",
+    "eventTitle": "EHC Conference 2026",
+    "eventDate": "2–4 Ekim 2026",
+    "venue": "Renaissance Polat Istanbul Hotel, İstanbul",
+    "whyTurkey": "WHO Avrupa Bölgesi'ndeki 49 ulusal üyeyi (Doğu Avrupa/BDT dahil) İngilizce-Rusça simultane çeviriyle kolay uçuşlu İstanbul'da topluyor.",
+    "frequency": "Yıllık Avrupa Rotasyonu (2026 İstanbul)",
+    "contactName": "Roberta Sadauskaite",
+    "contactTitle": "Staff Contact / Operations",
+    "email": "roberta.sadauskaite@ehc.eu",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "EHC Conference 2026",
+        "url": "https://www.ehc.eu/event/ehc-conference-2026/"
+      }
+    ],
+    "productionNeed": "Renaissance Polat salonunda EN-RU-TR simultane çeviri, erişilebilir sahne LED ve konaklama koordinasyonu",
+    "hookAr": "Hello Roberta, following EHC Conference 2026 at Renaissance Polat Istanbul, Royal MICE can serve as your local Istanbul AV, simultaneous interpretation, and hotel logistics partner for future regional workshops.",
+    "hookTr": "Doğrudan Roberta Sadauskaite (roberta.sadauskaite@ehc.eu) ve +32 2 343 41 26 doğrulandı. MX: Google Workspace.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +32 2 343 41 26 | Genel: office@ehc.eu | MX: Google Workspace."
+  },
+  {
+    "id": "real-074",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 89,
+    "company": "ICMART (Medical Acupuncture World Congress)",
+    "country": "Belçika (Brüksel)",
+    "language": "İngilizce / Türkçe",
+    "segment": "P1-YABANCI",
+    "vertical": "Uluslararası Medikal Kongre",
+    "companySize": "Global Medikal Federasyon",
+    "eventTitle": "39th ICMART World Congress on Medical Acupuncture",
+    "eventDate": "6–8 Kasım 2026",
+    "venue": "Renaissance Polat Istanbul Hotel, İstanbul",
+    "whyTurkey": "İstanbul'un Avrupa-Asya köprüsü ve Türkiye'deki 10.000+ üyeli 4 akupunktur derneğiyle ortaklık sayesinde İstanbul seçildi.",
+    "frequency": "Yıllık Dünya Rotasyonu (2026 İstanbul)",
+    "contactName": "Konstantina Theodoratou (Başkan) / Bros Group PCO",
+    "contactTitle": "ICMART President / Local PCO",
+    "email": "info@icmart.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "ICMART 2026 Resmi Site",
+        "url": "https://icmart2026.org/"
+      },
+      {
+        "label": "ICMART Ana Portal",
+        "url": "https://icmart.org"
+      }
+    ],
+    "productionNeed": "Çok salonlu kongre LED/AV sistemleri, sergi standları ve simultane çeviri taşeronluğu",
+    "hookAr": "Hello Konstantina & ICMART Secretariat, following your 39th World Congress at Renaissance Polat Istanbul, Royal MICE offers turnkey local AV, LED screens, and exhibition booth support for future Türkiye medical events.",
+    "hookTr": "Başkan Konstantina Theodoratou ve yerel PCO Bros (yagmur.tuncel@brosgroup.net) doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +30 210 894 0532 | MX doğrulandı."
   },
   {
     "id": "real-004",
@@ -517,7 +841,9 @@
     "hookAr": "السلام عليكم فريق SAMS في تركيا، نتابع مؤتمراتكم الطبية الدولية في إسطنبول. بصفتنا فريقاً عربياً متمرساً في تجهيز المؤتمرات الطبية في إسطنبول (الترجمة الفورية، القاعات، الفنادق، وشاشات العرض)، يسعدنا دعم مؤتمركم السنوي القادم.",
     "hookTr": "ICVB'de iki kez yer alan Arap/Suriyeli hekim topluluğu; Turkey@sams-usa.net ve saleht@sams-usa.net üzerinden ulaşılabilir.",
     "status": "Doğrulandı",
-    "notes": "Diğer mailler: saleht@sams-usa.net, info@sams-usa.net, sams.jo.info@sams-usa.net | Tel: +90 342 502 08 38 | MX: Google Workspace."
+    "notes": "Diğer mailler: saleht@sams-usa.net, info@sams-usa.net, sams.jo.info@sams-usa.net | Tel: +90 342 502 08 38 | MX: Google Workspace.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-031",
@@ -549,7 +875,9 @@
     "hookAr": "Hello MASAYA Business Team, we support international business forums in Istanbul with turnkey venue booking, simultaneous interpretation (FR/EN/TR/AR), LED stages, and delegate hotels.",
     "hookTr": "Afrika-Türkiye B2B forumu düzenliyorlar; hem Türkiye hattı (+90 541 667 51 31) hem Fildişi Sahili WhatsApp (+225 07 98 51 71 10) doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "WA 2: +225 07 98 51 71 10 | MX doğrulandı."
+    "notes": "WA 2: +225 07 98 51 71 10 | MX doğrulandı.",
+    "whyTurkey": "Avrupa–Asya–MENA ortak buluşma üssü, güçlü 5★ kongre otelleri ve rekabetçi etkinlik maliyeti.",
+    "isForeign5Y": true
   },
   {
     "id": "real-046",
@@ -581,7 +909,77 @@
     "hookAr": "السلام عليكم فريق منتدى ليبيا للتكنولوجيا في إسطنبول، بصفتنا شركة عربية متخصصة في تجهيز المؤتمرات والفعاليات التقنية في إسطنبول، يسعدنا التعاون معكم في فعالياتكم وورشاتكم القادمة في تركيا.",
     "hookTr": "Bahçelievler Nish Residence'da İstanbul ofisi ve +90 534 830 12 44 hattı var.",
     "status": "Doğrulandı",
-    "notes": "Libya hatları: +218 91 4060898, +218 94 5074128 | MX doğrulandı."
+    "notes": "Libya hatları: +218 91 4060898, +218 94 5074128 | MX doğrulandı.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
+  },
+  {
+    "id": "real-075",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 88,
+    "company": "Begin Group (Begin Edu Fairs Türkiye)",
+    "country": "Almanya (Berlin)",
+    "language": "İngilizce / Türkçe",
+    "segment": "P1-YABANCI",
+    "vertical": "Uluslararası Eğitim Fuarı & B2B Görüşmeler",
+    "companySize": "Orta Ölçekli Alman Fuar Şirketi",
+    "eventTitle": "Begin Edu Fairs Istanbul (İlkbahar & Sonbahar Turları)",
+    "eventDate": "2022–2026 Her İlkbahar & Sonbahar",
+    "venue": "İstanbul Otelleri",
+    "whyTurkey": "Yabancı üniversite ve yatılı okulları Türk öğrenciler ve okul danışmanlarıyla yılda iki kez İstanbul'da B2B masalarda buluşturuyor.",
+    "frequency": "Yılda 2x (Tekrarlayan)",
+    "contactName": "Begin Group Operations Team",
+    "contactTitle": "International Fairs Management",
+    "email": "info@begingroup.com",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "Begin Group Türkiye Sayfası",
+        "url": "https://www.begingroup.com/en/country/turkiye/"
+      }
+    ],
+    "productionNeed": "5★ otel B2B masa düzeni, roll-up/stant baskısı, yönlendirme, hostes/tercüman ve kayıt masası",
+    "hookAr": "Hello Begin Group Team, since you host spring and autumn Edu Fairs in Istanbul every year, Royal MICE can handle your local hotel hall logistics, booth printing, bilingual staff, and AV equipment.",
+    "hookTr": "Yılda 2 kez İstanbul'a gelen Alman eğitim fuarı şirketi! Tel: +49 (30) 3080-7313 | MX: Google Workspace.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +49 30 3080 7313 | MX: Google Workspace."
+  },
+  {
+    "id": "real-076",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 88,
+    "company": "ICEF (ICEF Eurasia Istanbul)",
+    "country": "Almanya (Bonn)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Uluslararası B2B Eğitim & Acente Fuarı",
+    "companySize": "Orta Ölçekli Global B2B Eğitim Şirketi",
+    "eventTitle": "ICEF Eurasia 2025",
+    "eventDate": "17–19 Mart 2025 (Yıllık Bölgesel)",
+    "venue": "İstanbul",
+    "whyTurkey": "Avrasya, Orta Doğu ve Türkiye eğitim acentelerini yüzlerce yabancı üniversiteyle İstanbul'da 1-on-1 masalarda buluşturuyor.",
+    "frequency": "Yıllık Bölgesel Etkinlik",
+    "contactName": "ICEF Events & Operations",
+    "contactTitle": "Global Events Team",
+    "email": "",
+    "emailVerified": false,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "ICEF Resmi Site",
+        "url": "https://www.icef.com/"
+      }
+    ],
+    "productionNeed": "Büyük otelde yüzlerce B2B görüşme masası, ses-ışık, dijital ekranlar ve konaklama blokajı",
+    "hookAr": "Hello ICEF Team, for your upcoming ICEF Eurasia editions in Istanbul, Royal MICE can act as your local production and booth/AV partner.",
+    "hookTr": "Alman merkezli global B2B fuar şirketi. Tel: +49 228 201190.",
+    "status": "Yeni Keşif",
+    "notes": "Tel: +49 228 201190."
   },
   {
     "id": "real-005",
@@ -621,7 +1019,9 @@
     "hookAr": "السلام عليكم فريق Discoverevents، نبارك لكم نجاح قمة العالم الحلال وGlobal Seller Summit في إسطنبول. بصفتنا شركة عربية متخصصة في تجهيز الأجنحة، شاشات LED، والفعاليات الجانبية للوفود الخليجية والعربية، يسعدنا التعاون معكم لنسخة 2027.",
     "hookTr": "Hem Discoverevents'in yan tedarikçisi hem de WHS2026 PDF/katılımcı firmalarına VIP otel yan etkinliği teklifi için kilit kapı.",
     "status": "Doğrulandı",
-    "notes": "Mailler: info@discoverevents.com.tr, info@globalsellersummit.com | Mobil: +90 536 740 07 41, Sabit: +90 212 485 82 10 | MX doğrulandı."
+    "notes": "Mailler: info@discoverevents.com.tr, info@globalsellersummit.com | Mobil: +90 536 740 07 41, Sabit: +90 212 485 82 10 | MX doğrulandı.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-047",
@@ -657,7 +1057,85 @@
     "hookAr": "السلام عليكم مجموعة كاروانجي (العراق)، نرحب بكم في إسطنبول خلال معرض WorldFood (جناح 3216). يسعدنا في Royal MICE تنظيم لقاءاتكم التجارية، الفنادق، والتغطية الإعلامية أثناء تواجدكم في إسطنبول.",
     "hookTr": "Irak'tan İstanbul'a düzenli gelen firma; +964 770 859 9559 ve +964 750 317 0999 hatları ile info@karwanchigroup.com doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Irak Mobil 2: +964 750 317 0999 | MX doğrulandı."
+    "notes": "Irak Mobil 2: +964 750 317 0999 | MX doğrulandı.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
+  },
+  {
+    "id": "real-077",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 87,
+    "company": "ICPA (Int'l Corrections and Prisons Association)",
+    "country": "Kanada / ABD",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Uluslararası Kamu & Hukuk Konferansı",
+    "companySize": "Uluslararası Mesleki Birlik",
+    "eventTitle": "ICPA Annual Conference 2025",
+    "eventDate": "26–31 Ekim 2025",
+    "venue": "Conrad Istanbul Bosphorus, Beşiktaş",
+    "whyTurkey": "Conrad Istanbul Bosphorus'ta oda blokajı, genel oturumlar ve saha ziyaretlerini birleştiren yıllık küresel konferans.",
+    "frequency": "Yıllık Küresel Konferans (2025 İstanbul)",
+    "contactName": "Natalie Boal / Catalin Ungureanu",
+    "contactTitle": "Executive Director / Events Manager",
+    "email": "contacticpa@icpa.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "ICPA 2025 İstanbul Sayfası",
+        "url": "https://icpa.org/events/past-events/icpa2025-annual-conference/-accommodation.html"
+      },
+      {
+        "label": "ICPA Yönetim Ekibi",
+        "url": "https://icpa.org/icpa-about/meet-our-executive-team.html"
+      }
+    ],
+    "productionNeed": "5★ otel salonu AV, simultane çeviri, saha transferleri (otobüs/VIP) ve gala prodüksiyonu",
+    "hookAr": "Hello Catalin & Natalie, following ICPA 2025 at Conrad Istanbul Bosphorus, keep Royal MICE in mind as your Istanbul/MENA technical production and DMC partner for future regional workshops.",
+    "hookTr": "Doğrudan Events Manager Catalin Ungureanu ve Executive Director Natalie Boal isimleri doğrulandı! MX: Microsoft 365.",
+    "status": "Doğrulandı",
+    "notes": "MX: Microsoft 365."
+  },
+  {
+    "id": "real-078",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 87,
+    "company": "Strategic Management Society (SMS)",
+    "country": "ABD (Chicago)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Uluslararası Strateji & Yönetim Konferansı",
+    "companySize": "ABD Merkezli Akademik/İş Birliği",
+    "eventTitle": "SMS 44th Annual Conference",
+    "eventDate": "19–22 Ekim 2024",
+    "venue": "İstanbul, Türkiye",
+    "whyTurkey": "SMS resmi açıklamasında İstanbul'u 'binlerce yıllık medeniyetlerin buluşma noktası' olduğu için konferans temasına en uygun şehir seçtiğini belirtti.",
+    "frequency": "Yıllık Global Rotasyon (2024 İstanbul)",
+    "contactName": "Barbara Grobicki / Anna Allen / Lauren Mancini",
+    "contactTitle": "Executive Director / Director of Events / Assoc. Manager Events",
+    "email": "sms@strategicmanagement.net",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "SMS 2024 İstanbul",
+        "url": "https://www.strategicmanagement.net/conferences-events/annual-conference-2024/"
+      },
+      {
+        "label": "SMS İletişim & Ekip",
+        "url": "https://www.strategicmanagement.net/about-sms/contact-us/"
+      }
+    ],
+    "productionNeed": "Çok salonlu akademik/iş zirvesi AV/LED, kayıt desk ve Boğaz gala organizasyonu",
+    "hookAr": "Hello Anna & Lauren, following SMS's 44th Annual Conference in Istanbul, Royal MICE would be delighted to support any upcoming SMS special conferences or regional workshops in Türkiye and MENA.",
+    "hookTr": "Director of Events (Anna Allen) ve Events Manager (Lauren Mancini) doğrudan doğrulandı. Tel: +1 312 492 6224 | MX: Microsoft 365.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +1 312 492 6224 | MX: Microsoft 365."
   },
   {
     "id": "real-006",
@@ -693,7 +1171,9 @@
     "hookAr": "Hello Mark & Jeff, following GTR Türkiye's growing 560+ attendee footprint in Istanbul, Royal MICE would love to act as your local on-ground technical production, LED stage, and AV logistics partner for 2027.",
     "hookTr": "Londra merkezli yabancı organizatör — doğrudan Event Logistics direktörü Mark Daly adına İngilizce teklif maili atılabilir.",
     "status": "Doğrulandı",
-    "notes": "Tel: +44 20 8673 9666 | Diğer isimler: George Mitchell / Beatrice Boldini (Associate Director Events) | MX: Microsoft 365."
+    "notes": "Tel: +44 20 8673 9666 | Diğer isimler: George Mitchell / Beatrice Boldini (Associate Director Events) | MX: Microsoft 365.",
+    "whyTurkey": "Avrupa–Asya–MENA ortak buluşma üssü, güçlü 5★ kongre otelleri ve rekabetçi etkinlik maliyeti.",
+    "isForeign5Y": true
   },
   {
     "id": "real-032",
@@ -725,7 +1205,9 @@
     "hookAr": "السلام عليكم أستاذ عبد الكريم (تجمع ابتكار)، تابعنا مؤتمر التقنيات الناشئة ETC 2026 في إسطنبول، ويسعدنا في Royal MICE التعاون معكم كشريك تجهيز تقني وإعلامي لنسخة 2027.",
     "hookTr": "Kurucu Abdulkarim Lahmuni ismi doğrulandı; MX: ibtikar.tr aktif (mail.authdeep.com). İletişim sayfası/LinkedIn'den direkt erişim.",
     "status": "Yeni Keşif",
-    "notes": "Kurucu: Abdulkarim Lahmuni | Domain MX aktif."
+    "notes": "Kurucu: Abdulkarim Lahmuni | Domain MX aktif.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-048",
@@ -761,7 +1243,115 @@
     "hookAr": "السلام عليكم فريق Chocolate Lake (الأردن)، أهلاً بكم في إسطنبول بمعرض WorldFood (جناح 5214). نقدم في Royal MICE خدمات التغطية الإعلامية، الترجمة، وحجوزات الفنادق والفعاليات الجانبية في إسطنبول.",
     "hookTr": "Ürdün ofis mobil hattı (+962798884949) ve Microsoft 365 MX doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Alternatif mail: Info@chocolake.com.jo | Fabrika: +96264391110."
+    "notes": "Alternatif mail: Info@chocolake.com.jo | Fabrika: +96264391110.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
+  },
+  {
+    "id": "real-079",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 86,
+    "company": "Teklip (Blockchain Economy Istanbul Summit)",
+    "country": "Birleşik Krallık (Londra)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Kripto, Fintech & Blockchain Zirvesi",
+    "companySize": "Londra Merkezli Zirve Şirketi",
+    "eventTitle": "7th Blockchain Economy Istanbul Summit",
+    "eventDate": "10–11 Mayıs 2023 (Tekrarlayan Seri)",
+    "venue": "İstanbul",
+    "whyTurkey": "İstanbul'u Avrasya finans merkezi olarak seçip Türkiye'deki %16 kripto adaptasyonuna (13.6M kullanıcı) odaklanarak 80+ ülkeden katılımcı topluyor.",
+    "frequency": "Tekrarlayan Seri",
+    "contactName": "Teklip Events Team",
+    "contactTitle": "Summit Management",
+    "email": "contact@teklip.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "Blockchain Economy İstanbul",
+        "url": "https://blockchaineconomy.istanbul/en"
+      },
+      {
+        "label": "Teklip Resmi Site",
+        "url": "https://teklip.org"
+      }
+    ],
+    "productionNeed": "Büyük fuar/sahne LED duvarları, sponsor stantları, simultane çeviri ve VIP speaker otelleri",
+    "hookAr": "Hello Teklip Team, for your next Blockchain Economy Summit in Istanbul, Royal MICE supplies high-res LED stages, exhibition booths, and full event production locally.",
+    "hookTr": "Londra merkezli organizatör — MX: Microsoft 365 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "MX: Microsoft 365."
+  },
+  {
+    "id": "real-080",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 86,
+    "company": "World LNG Summit & Awards",
+    "country": "Birleşik Krallık / Uluslararası (dmg events)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Enerji, LNG Zirvesi & Ödül Töreni",
+    "companySize": "Uluslararası Enerji Zirve Ekibi",
+    "eventTitle": "26th World LNG Summit & Awards",
+    "eventDate": "1–4 Aralık 2026 (Bu Hafta İstanbul'da!)",
+    "venue": "İstanbul (BOTAŞ Ev Sahipliğinde)",
+    "whyTurkey": "Türkiye'nin Avrupa–Kafkasya–Orta Doğu enerji koridoru ve LNG merkezi rolü sayesinde 26. edisyon İstanbul'da düzenlendi.",
+    "frequency": "Yıllık Küresel Zirve (2026 İstanbul)",
+    "contactName": "World LNG Summit Team",
+    "contactTitle": "Delegate & Marketing Operations",
+    "email": "info@worldlngsummit.com",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "World LNG Summit İletişim",
+        "url": "https://www.worldlngsummit.com/"
+      }
+    ],
+    "productionNeed": "Üst düzey enerji bakan/CEO gala yemeği, çok dilli simultane, LED sahne ve VIP protokol transferi",
+    "hookAr": "Hello World LNG Summit Team, congratulations on the 26th edition in Istanbul. Royal MICE can support your future Türkiye or MENA energy forums with local AV, staging, and delegate hospitality.",
+    "hookTr": "1–4 Aralık 2026'da (2 gün önce!) İstanbul'da yapılan dev enerji zirvesi! Mailler: info@, marketing@, sales@, delegates@worldlngsummit.com | MX: Microsoft 365.",
+    "status": "Doğrulandı",
+    "notes": "MX: Microsoft 365."
+  },
+  {
+    "id": "real-081",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 86,
+    "company": "Security Cargo Network (SCN)",
+    "country": "İspanya (Barselona)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Uluslararası Lojistik Ağı Konferansı",
+    "companySize": "İspanya Merkezli Global Lojistik Ağı",
+    "eventTitle": "21st SCN International Annual Conference",
+    "eventDate": "16–19 Eylül 2025",
+    "venue": "Hilton Istanbul Bomonti Hotel & Conference Center",
+    "whyTurkey": "İstanbul'un küresel lojistik merkezini yerinde incelemek ve üyelere 1-on-1 iş görüşmeleri yaptırmak için Hilton Bomonti'yi seçti.",
+    "frequency": "Yıllık Küresel Konferans (2025 İstanbul)",
+    "contactName": "SCN Operations Team",
+    "contactTitle": "Network & Conference Team",
+    "email": "hello@securitycargonetwork.com",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "SCN 2025 İstanbul Sayfası",
+        "url": "https://www.scnconference.com/conference/21st-scn-int-conference-turkey-2025/"
+      }
+    ],
+    "productionNeed": "Hilton Bomonti 1-on-1 toplantı salonu kurulumu, sponsor stantları, gala ve Boğaz turu",
+    "hookAr": "Hello SCN Team, following your 21st Annual Conference at Hilton Bomonti Istanbul, Royal MICE would love to support future regional SCN meetings in Türkiye or MENA.",
+    "hookTr": "Tel: +34 93 742 6399 | MX: Microsoft 365 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "MX: Microsoft 365."
   },
   {
     "id": "real-007",
@@ -797,7 +1387,9 @@
     "hookAr": "السلام عليكم أمانة منتدى الأعمال الدولي IBF، نبارك لكم نجاح النسخة 29 في إسطنبول ونسعد بتقديم خدمات Royal MICE في التجهيز التقني والترجمة الفورية والضيافة للوفود العربية في فعالياتكم القادمة.",
     "hookTr": "Tam Arapça program yayınlayan yıllık büyük iş forumu. Gelen yabancı heyetlerin otel yan etkinlikleri için de köprü.",
     "status": "Doğrulandı",
-    "notes": "Tel: +90 212 395 00 00 | Alternatif: musiad@musiad.org.tr | MX doğrulandı."
+    "notes": "Tel: +90 212 395 00 00 | Alternatif: musiad@musiad.org.tr | MX doğrulandı.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-049",
@@ -833,7 +1425,9 @@
     "hookAr": "السلام عليكم أمانة جائزة عبد اللطيف الفوزان، تابعنا مؤتمركم الدولي في إسطنبول، ويسعدنا في Royal MICE تقديم خدماتنا لتنظيم المؤتمرات وحفلات التكريم في إسطنبول.",
     "hookTr": "Suudi kurumsal konferans & ödül organizasyonu — Tel: +966 13 895 9725 | MX: Google Workspace.",
     "status": "Doğrulandı",
-    "notes": "Gelecek İstanbul çalıştay ve ödül geceleri için yüksek bütçeli Suudi kurum."
+    "notes": "Gelecek İstanbul çalıştay ve ödül geceleri için yüksek bütçeli Suudi kurum.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-050",
@@ -869,7 +1463,9 @@
     "hookAr": "السلام عليكم فريق بلدنا (الأردن)، نرحب بكم في إسطنبول لمعرض WorldFood (جناح 4333). يسعدنا تقديم خدمات التصوير والترجمة والفعاليات الجانبية في إسطنبول.",
     "hookTr": "Tel: +962 6 5344 780 | MX doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "15 Aralık 2026'da İstanbul Fuar Merkezi Hall 4'te."
+    "notes": "15 Aralık 2026'da İstanbul Fuar Merkezi Hall 4'te.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-051",
@@ -905,7 +1501,119 @@
     "hookAr": "السلام عليكم فريق التسويق والتصدير في Arab Dairy، أهلاً بكم في إسطنبول لمعرض WorldFood (جناح 2171A). يسعدنا دعمكم بالتغطية الإعلامية والترجمة وخدمات الفعاليات في إسطنبول.",
     "hookTr": "Mailler: marketing@arabdairy.com, export@arabdairy.com, info@arabdairy.com | MX: Microsoft 365.",
     "status": "Doğrulandı",
-    "notes": "15–18 Aralık'ta İFM Hall 2'de."
+    "notes": "15–18 Aralık'ta İFM Hall 2'de.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
+  },
+  {
+    "id": "real-082",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 85,
+    "company": "SITE (Society for Incentive Travel Excellence)",
+    "country": "ABD (Chicago)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Küresel Teşvik Seyahati & MICE Konferansı",
+    "companySize": "Global MICE Birliği",
+    "eventTitle": "SITE Global Conference 2024",
+    "eventDate": "26–29 Şubat 2024",
+    "venue": "İstanbul & Çırağan Palace Kempinski (Crystal Awards Gala)",
+    "whyTurkey": "Doğu-Batı sentezini kutlamak ve küresel ~500 MICE karar vericisini SITE Türkiye komitesiyle İstanbul'da buluşturmak için düzenlendi.",
+    "frequency": "Yıllık Global Zirve (2024 İstanbul)",
+    "contactName": "Annette Gregg (CEO) / Dianne Heffernan (Sourcing Mgr)",
+    "contactTitle": "CEO / Sourcing Manager / Head of BD",
+    "email": "",
+    "emailVerified": false,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "SITE Global Portal",
+        "url": "https://siteglobal.com/?s=Istanbul+2024"
+      },
+      {
+        "label": "ICVB Desteklenen Kongre",
+        "url": "https://www.icvb.org.tr/supported-congresses/"
+      }
+    ],
+    "productionNeed": "MICE sektörünün tam içindeki bu birliğin bölgesel toplantılarında LED/AV & yerel DMC ortaklığı",
+    "hookAr": "Hello Dianne & Samantha, following SITE Global Conference in Istanbul, Royal MICE can support SITE EMEA / regional events in Türkiye with AV, LED staging, and hospitality.",
+    "hookTr": "Doğrudan Sourcing Manager Dianne Heffernan ve BD Head Samantha Nicastro isimleri + Tel: +1 312-321-5148 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +1 312-321-5148 | Liderler: Annette Gregg, Hasan Dinc, Dallas Lyons III."
+  },
+  {
+    "id": "real-083",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 85,
+    "company": "EASO (European Association for the Study of Obesity)",
+    "country": "Birleşik Krallık (Londra)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Avrupa Medikal Kongresi (Obezite)",
+    "companySize": "Avrupa Medikal Birliği",
+    "eventTitle": "33rd European Congress on Obesity (ECO 2026)",
+    "eventDate": "12–15 Mayıs 2026",
+    "venue": "İstanbul, Türkiye",
+    "whyTurkey": "Avrupa'nın en büyük yıllık obezite kongresini Türkiye'nin medikal gücü ve kongre altyapısı sebebiyle Mayıs 2026'da İstanbul'a taşıdı.",
+    "frequency": "Yıllık Avrupa Kongresi (2026 İstanbul)",
+    "contactName": "EASO Communications / Events Team",
+    "contactTitle": "Congress & Enquiries",
+    "email": "enquiries@easo.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "EASO Resmi İletişim",
+        "url": "https://easo.org/about-easo/contact/"
+      }
+    ],
+    "productionNeed": "Çok salonlu medikal kongre AV/LED, ilaç/medikal fuar standları ve simultane",
+    "hookAr": "Hello EASO Team (ewoodward / jbowman), following ECO 2026 in Istanbul, Royal MICE is available as a local AV, LED, and exhibition stand partner for any follow-up regional meetings in Türkiye.",
+    "hookTr": "Kişisel ekip mailleri de doğrulandı: ewoodward@easo.org, jbowman@easo.org, coms@easo.org | MX: Microsoft 365.",
+    "status": "Doğrulandı",
+    "notes": "MX: Microsoft 365."
+  },
+  {
+    "id": "real-084",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 85,
+    "company": "FDI World Dental Federation",
+    "country": "İsviçre (Cenevre)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Dünya Diş Hekimliği Kongresi & Sergisi",
+    "companySize": "Cenevre Merkezli Dünya Federasyonu",
+    "eventTitle": "FDI World Dental Congress 2024",
+    "eventDate": "12–15 Eylül 2024",
+    "venue": "İstanbul Kongre Merkezi / ICC Bölgesi",
+    "whyTurkey": "Türk Dişhekimleri Birliği (TDB) ortaklığıyla küresel diş hekimlerini ve dental markaları İstanbul'da buluşturdu.",
+    "frequency": "Yıllık Dünya Rotasyonu (2024 İstanbul)",
+    "contactName": "Dr. Nikolai Sharkov / Assist. Prof. Duygu İlhan",
+    "contactTitle": "President / Council Member (Türkiye)",
+    "email": "info@fdiworlddental.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "FDI 2024 İstanbul",
+        "url": "https://www.fdiworlddental.org/world-dental-congress-2024"
+      },
+      {
+        "label": "FDI Konsey",
+        "url": "https://www.fdiworlddental.org/council"
+      }
+    ],
+    "productionNeed": "Dental fuar standları, workshop canlı yayın kamera/LED sistemleri ve simultane",
+    "hookAr": "Hello FDI Team, following the successful FDI World Dental Congress in Istanbul, we would love to support future regional dental symposia and partner exhibitions in Türkiye.",
+    "hookTr": "Türkiye konsey üyesi (Duygu İlhan) dahil liderlik isimleri, +41 22 560 81 50 ve MX (Microsoft 365) doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +41 22 560 81 50 | MX: Microsoft 365."
   },
   {
     "id": "real-008",
@@ -941,7 +1649,9 @@
     "hookAr": "Ender Bey merhaba, 22 Aralık'taki 7. E-Ticaret Zirvesi ve yıl içindeki 4 zirveniz için İstanbul merkezli sahne, LED ekran, ses-ışık ve sponsor standı altyapımızla teknik çözüm ortağı olmak isteriz.",
     "hookTr": "Künye sayfasından karar verici Ender Satıcı adı ve doğrudan 0535 019 07 39 cep numarası doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Yılda 4 farklı dikeyde (E-Ticaret, İklim, İK, Pazarlama) zirve düzenliyorlar."
+    "notes": "Yılda 4 farklı dikeyde (E-Ticaret, İklim, İK, Pazarlama) zirve düzenliyorlar.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-009",
@@ -977,7 +1687,9 @@
     "hookAr": "السلام عليكم دكتور فرناس، شاهدنا إعلانكم عن MENA Iron Academy 2026 في إسطنبول. بصفتنا شركة عربية في إسطنبول متخصصة في تنظيم المؤتمرات والورش الطبية (القاعات، الفنادق، والتجهيز التقني)، يسعدنا خدمتك في إسطنبول.",
     "hookTr": "Meta Ad Library üzerinden yakalanan aktif Arap hekim organizasyonu — Instagram DM ve sayfa üzerinden hızlı dönüş alınabilir.",
     "status": "Yeni Keşif",
-    "notes": "Instagram: @dr.firnassahawneh üzerinden WhatsApp/mail netleştirilecek."
+    "notes": "Instagram: @dr.firnassahawneh üzerinden WhatsApp/mail netleştirilecek.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-033",
@@ -1009,7 +1721,9 @@
     "hookAr": "Hello Istanbul Youth Summit Team, as a full-service Istanbul MICE agency (hotels, tours, conference halls, LED stages), we can manage your entire on-ground Istanbul logistics and production.",
     "hookTr": "Endonezya'dan İstanbul'a yüzlerce katılımcı getiren yıllık zirve — otel + tur + salon paketi için tam Royal MICE müşterisi! WhatsApp: +62 851 7338 6622.",
     "status": "Doğrulandı",
-    "notes": "WhatsApp: +62 851 7338 6622 | Mail: istanbulyouthsummit@gmail.com."
+    "notes": "WhatsApp: +62 851 7338 6622 | Mail: istanbulyouthsummit@gmail.com.",
+    "whyTurkey": "Avrupa–Asya–MENA ortak buluşma üssü, güçlü 5★ kongre otelleri ve rekabetçi etkinlik maliyeti.",
+    "isForeign5Y": true
   },
   {
     "id": "real-034",
@@ -1045,7 +1759,9 @@
     "hookAr": "Merhaba TABA / AFEX Ekibi, yılda iki kez İstanbul'da düzenlediğiniz AFEX Afrika İş Forumu & Fuarı için stant, LED sahne, simultane ve heyet konaklama desteği sunabiliriz.",
     "hookTr": "Yılda 2 kez İstanbul'da Afrika iş forumu + fuar yapıyorlar. Tel: +90 (212) 603 18 93 | MX: Google Workspace.",
     "status": "Doğrulandı",
-    "notes": "Tel: +90 212 603 18 93 | MX doğrulandı."
+    "notes": "Tel: +90 212 603 18 93 | MX doğrulandı.",
+    "whyTurkey": "Avrupa–Asya–MENA ortak buluşma üssü, güçlü 5★ kongre otelleri ve rekabetçi etkinlik maliyeti.",
+    "isForeign5Y": true
   },
   {
     "id": "real-052",
@@ -1081,7 +1797,9 @@
     "hookAr": "السلام عليكم فريق Akpa.medal، شاهدنا إعلانكم الموجه للإمارات حول مشاركتكم في معرض أوراسيا إسطنبول. نقدم في Royal MICE تصميم وتنفيذ أجنحة المعارض وشاشات LED والتغطية الإعلامية في إسطنبول.",
     "hookTr": "BAE'de aktif Arapça Meta reklamı çıkıyor ve reklamda doğrudan +90 530 962 17 46 WhatsApp/telefon numarası var.",
     "status": "Doğrulandı",
-    "notes": "Instagram: @akpa_medal_ | Tel/WA: +90 530 962 17 46."
+    "notes": "Instagram: @akpa_medal_ | Tel/WA: +90 530 962 17 46.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-053",
@@ -1113,7 +1831,9 @@
     "hookAr": "Kerem Bey merhaba, Lazzoni Hotel'deki yıllık bayi toplantılarınız ve 35. yıl buluşmanız için kendi stok P1.9–P3.9 LED ekranlarımız, ses-ışık ve sahne kurulumumuzla doğrudan çözüm ortağınız olabiliriz.",
     "hookTr": "2025 ve 2026'da Lazzoni Hotel İstanbul'da üst üste bayi toplantısı yapmış ideal ölçekte firma! WA/GSM: +90 530 018 44 10.",
     "status": "Doğrulandı",
-    "notes": "Tel: +90 262 751 33 66 | GSM/WA: +90 530 018 44 10 | MX: Microsoft 365."
+    "notes": "Tel: +90 262 751 33 66 | GSM/WA: +90 530 018 44 10 | MX: Microsoft 365.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-054",
@@ -1145,7 +1865,123 @@
     "hookAr": "Merhaba Osstem Türkiye Ekibi, Hilton Bomonti'deki 12 Aralık workshopunuz ve 2027 eğitim/sempozyum takviminiz için canlı demo kamera-ekran sistemleri ve salon prodüksiyonu desteği sunabiliriz.",
     "hookTr": "Hilton Bomonti'de aktif workshop düzenliyorlar ve doğrudan +90 537 366 68 50 WhatsApp hattı var.",
     "status": "Doğrulandı",
-    "notes": "WhatsApp/Tel: +90 537 366 68 50 | MX doğrulandı."
+    "notes": "WhatsApp/Tel: +90 537 366 68 50 | MX doğrulandı.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
+  },
+  {
+    "id": "real-085",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 84,
+    "company": "QS (Quacquarelli Symonds)",
+    "country": "Birleşik Krallık (Londra)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Uluslararası MBA, Master & Arap Eğitim Forumları",
+    "companySize": "Global Yükseköğretim Şirketi",
+    "eventTitle": "QS Discover Master's & MBA Fairs Istanbul (2026) + QS Arab Forum",
+    "eventDate": "28 Şubat & 26 Eylül 2026 (+ 16–17 Ara 2026 QS Arab Forum)",
+    "venue": "İstanbul Otelleri",
+    "whyTurkey": "Yılda en az 2 kez İstanbul'da Master/MBA eğitim fuarı yapıyor (ayrıca her Aralık QS Arab Forum düzenliyor).",
+    "frequency": "Yılda 2x İstanbul + Arap Forumu",
+    "contactName": "QS Events Team",
+    "contactTitle": "Events & Student Recruitment",
+    "email": "",
+    "emailVerified": false,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "QS Arab Forum 2026",
+        "url": "https://www.qs.com/conferences/arab-forum"
+      },
+      {
+        "label": "QS İletişim",
+        "url": "https://www.qs.com/contact-us/"
+      }
+    ],
+    "productionNeed": "5★ otel B2B üniversite standları, yönlendirme baskısı, LED ekran ve hostes ekibi",
+    "hookAr": "Hello QS Events Team, since QS hosts multiple Istanbul Master's/MBA Fairs every year as well as the QS Arab Forum, Royal MICE can supply turnkey Istanbul hotel setups, booth branding, and bilingual event staff.",
+    "hookTr": "Her yıl Şubat ve Eylül'de İstanbul'da düzenli B2B fuar yapıyorlar + Arap dünyası forumları var.",
+    "status": "Doğrulandı",
+    "notes": "Yılda 2 düzenli İstanbul etkinliği doğrulandı."
+  },
+  {
+    "id": "real-086",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 84,
+    "company": "ISQua (Int'l Society for Quality in Health Care)",
+    "country": "İrlanda (Dublin)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Uluslararası Sağlık Kalite Konferansı",
+    "companySize": "Dublin Merkezli Global Sağlık STK'sı",
+    "eventTitle": "ISQua's 40th International Conference",
+    "eventDate": "Eylül 2024",
+    "venue": "İstanbul, Türkiye",
+    "whyTurkey": "40. yıl dönümü konferansını Avrupa, Orta Doğu ve Asya sağlık yöneticilerini buluşturmak için İstanbul'da yaptı.",
+    "frequency": "Yıllık Küresel Konferans (2024 İstanbul)",
+    "contactName": "ISQua Conference Team",
+    "contactTitle": "Events & Operations",
+    "email": "info@isqua.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "ISQua Events (Istanbul 2024)",
+        "url": "https://isqua.org/events.html"
+      },
+      {
+        "label": "ISQua İletişim",
+        "url": "https://isqua.org/contact-us.html"
+      }
+    ],
+    "productionNeed": "Kongre salonu AV/LED, simultane çeviri ve sağlık turizmi yan etkinlikleri",
+    "hookAr": "Hello ISQua Team, following ISQua's 40th International Conference in Istanbul, Royal MICE can support your future EMEA or Türkiye healthcare workshops and events.",
+    "hookTr": "ISQua resmi sayfasında 'Istanbul, Türkiye 2024' logosu ve info@isqua.org doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "MX: Barracuda/ESS doğrulandı."
+  },
+  {
+    "id": "real-087",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 84,
+    "company": "International Road Federation (IRF)",
+    "country": "İsviçre (Cenevre)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Küresel Ulaştırma & Altyapı Kongresi",
+    "companySize": "Cenevre Merkezli Uluslararası Federasyon",
+    "eventTitle": "IRF World Congress 2024",
+    "eventDate": "15–18 Ekim 2024",
+    "venue": "İstanbul Kongre Merkezi (ICC)",
+    "whyTurkey": "'İki kıta üzerindeki şehir' vurgusuyla Avrupa, Asya ve MENA ulaşım liderlerini ICC'de bir araya getirdi.",
+    "frequency": "Küresel Kongre (2024 İstanbul)",
+    "contactName": "Gonzalo Alcaraz",
+    "contactTitle": "Director General & CEO",
+    "email": "info@irfofficial.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "IRF World Congress 2024",
+        "url": "https://irfofficial.org/event/irf-world-congress-2024/"
+      },
+      {
+        "label": "IRF Sekreterya",
+        "url": "https://irfofficial.org/irf-secretariat/"
+      }
+    ],
+    "productionNeed": "ICC sergileme standları, çok dilli simultane, LED sahne ve VIP delegasyon lojistiği",
+    "hookAr": "Hello Gonzalo & IRF Team, following the IRF World Congress at ICC Istanbul, Royal MICE offers full Istanbul & MENA regional workshop and exhibition production.",
+    "hookTr": "CEO Gonzalo Alcaraz, +41 22 306 0260 ve MX: Microsoft 365 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +41 22 306 0260 | MX: Microsoft 365."
   },
   {
     "id": "real-010",
@@ -1181,7 +2017,9 @@
     "hookAr": "Hello Eurasia Research Team, we noticed your recurring HuSoc & ICBEL conferences at Nippon Hotel Istanbul. As a local Istanbul MICE & AV agency, we can supply turnkey hotel halls, AV/LED, and pre/post tours at competitive local rates.",
     "hookTr": "Eventbrite'da 623 etkinlik düzenlemiş profesyonel yabancı MICE firması. İstanbul'daki yerel saha partneri olma teklifi gönder.",
     "status": "Doğrulandı",
-    "notes": "Tel: +91 7290808650 | MX: Zoho doğrulandı."
+    "notes": "Tel: +91 7290808650 | MX: Zoho doğrulandı.",
+    "whyTurkey": "Avrupa–Asya–MENA ortak buluşma üssü, güçlü 5★ kongre otelleri ve rekabetçi etkinlik maliyeti.",
+    "isForeign5Y": true
   },
   {
     "id": "real-011",
@@ -1217,7 +2055,9 @@
     "hookAr": "Merhaba, 20 Mart 2027'deki Longevity Reset Summit reklamınızı inceledik. Sahne LED ekranları, fuaye stant kurulumu ve uluslararası konuklar için çok dilli tercüme/konaklama desteğimizle yanınızda olmak isteriz.",
     "hookTr": "Aktif Meta reklamı çıkan sağlık/estetik zirvesi. MX: dekongroup.com doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Tel: +90 212 347 63 00 | MX doğrulandı."
+    "notes": "Tel: +90 212 347 63 00 | MX doğrulandı.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-035",
@@ -1249,7 +2089,9 @@
     "hookAr": "Merhaba EDAD & K2 Ekibi, Swissôtel Bosphorus'ta düzenlenen uluslararası kongre ve workshop serilerinizde LED sahne ve teknik prodüksiyon tedarikçisi olarak yer almak isteriz.",
     "hookTr": "Dernek maili: edad@edad.org.tr (+90 212 217 47 07) | Sekreterya: edad2026@k2-events.com (+90 216 428 95 51) | MX: Microsoft 365.",
     "status": "Doğrulandı",
-    "notes": "Mailler: edad@edad.org.tr, damla@edad.org.tr, sinem@edad.org.tr, edad2026@k2-events.com | GSM: +90 533 379 22 86."
+    "notes": "Mailler: edad@edad.org.tr, damla@edad.org.tr, sinem@edad.org.tr, edad2026@k2-events.com | GSM: +90 533 379 22 86.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-055",
@@ -1281,7 +2123,187 @@
     "hookAr": "Birol Bey merhaba, Mövenpick Istanbul'daki yıl sonu bayi toplantılarınız ve MIA Academy etkinlikleriniz için sahne LED, ses-ışık ve video çekimi paketi sunabiliriz.",
     "hookTr": "Genel Koordinatör Birol Balcı adı + Mövenpick Marmara Sea otel izi doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Alternatif: sales@modeimplant.com | Tel: +90 212 612 64 09 | MX: Microsoft 365."
+    "notes": "Alternatif: sales@modeimplant.com | Tel: +90 212 612 64 09 | MX: Microsoft 365.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
+  },
+  {
+    "id": "real-088",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 83,
+    "company": "AIPPI (Int'l Assoc. for Protection of IP)",
+    "country": "İsviçre (Zürih)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Fikri Mülkiyet Dünya Kongresi",
+    "companySize": "Zürih Merkezli Global Birlik",
+    "eventTitle": "2023 AIPPI World Congress (>2.000 Katılımcı, ~70 Ülke)",
+    "eventDate": "22–25 Ekim 2023",
+    "venue": "Hilton Istanbul Bomonti Hotel & Conference Center",
+    "whyTurkey": "Yönetim kurulunda %92 oyla seçilip 70 ülkeden 2.000+ hukuk uzmanını Hilton Bomonti'de ağırladı.",
+    "frequency": "Yıllık Dünya Kongresi (2023 İstanbul)",
+    "contactName": "Esra Dündar-Loiseau / AIPPI Secretariat",
+    "contactTitle": "2023 Advisory Committee Chair / Secretariat",
+    "email": "mail@aippi.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "AIPPI 2023 İstanbul Raporu",
+        "url": "https://www.aippi.org/news/the-wind-of-a-world-congress-passed-through-istanbul-2023-aippi-world-congress/"
+      }
+    ],
+    "productionNeed": "Hilton Bomonti çoklu salon AV, simultane, gala prodüksiyonu ve sponsor standları",
+    "hookAr": "Hello AIPPI Team, following the 2,000+ delegate World Congress at Hilton Bomonti Istanbul, Royal MICE can assist with any regional AIPPI meetings or partner receptions in Türkiye.",
+    "hookTr": "Tel: +41 44 280 58 80 | MX: Microsoft 365 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +41 44 280 58 80 | MX: Microsoft 365."
+  },
+  {
+    "id": "real-089",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 83,
+    "company": "The Transplantation Society (TTS)",
+    "country": "Kanada (Montreal)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Dünya Organ Nakli Kongresi",
+    "companySize": "Montreal Merkezli Global Tıp Derneği",
+    "eventTitle": "TTS 2024 International Congress",
+    "eventDate": "22–25 Eylül 2024",
+    "venue": "İstanbul, Türkiye",
+    "whyTurkey": "ICVB ve Türk transplantasyon camiası ortaklığıyla küresel tıp uzmanlarını İstanbul'da ağırladı.",
+    "frequency": "2 Yılda 1 Dünya Kongresi (2024 İstanbul)",
+    "contactName": "Amanda Mayer / Catherin Parker",
+    "contactTitle": "Director of Meetings / Executive Director",
+    "email": "amanda.mayer@tts.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "TTS İletişim & Yöneticiler",
+        "url": "https://tts.org/contact-us"
+      }
+    ],
+    "productionNeed": "Çok salonlu bilimsel kongre AV/LED, simultane ve delegasyon konaklama desteği",
+    "hookAr": "Hello Amanda & Catherin, following TTS 2024 in Istanbul, Royal MICE is at your service for future regional transplant/medical meetings in Türkiye and the Middle East.",
+    "hookTr": "Director of Meetings Amanda Mayer doğrudan maili + Tel: +1-514-874-1717 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "ED: catherin.parker@tts.org | Tel: +1 514 874 1717 | MX doğrulandı."
+  },
+  {
+    "id": "real-090",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 83,
+    "company": "World Association for Buiatrics (WAB — WBC 2026)",
+    "country": "Brezilya / Almanya (Global Veterinerlik Birliği)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Dünya Veterinerlik Kongresi",
+    "companySize": "Uluslararası Bilimsel Birlik",
+    "eventTitle": "World Buiatrics Congress (WBC) 2026",
+    "eventDate": "6–10 Eylül 2026",
+    "venue": "İstanbul (ICVB Resmi Takvimi)",
+    "whyTurkey": "Ulusal veterinerlik dernekleri arasında dönen iki yılda bir düzenlenen dünya kongresi 2026'da İstanbul'da yapıldı.",
+    "frequency": "2 Yılda 1 (2026 İstanbul)",
+    "contactName": "Ricardo Spacagna Jordão / Dr. Peter Heimberg",
+    "contactTitle": "President / Secretary General",
+    "email": "info@buiatrics.com",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "WAB Resmi Portal",
+        "url": "https://buiatrics.com/"
+      },
+      {
+        "label": "ICVB 2026 Takvimi",
+        "url": "https://www.icvb.org.tr/event/world-buiatrics-congress-wbc/"
+      }
+    ],
+    "productionNeed": "Kongre salonu AV/LED, fuar standları ve uluslararası veteriner hekim heyet lojistiği",
+    "hookAr": "Hello Ricardo & Peter, congratulations on WBC 2026 in Istanbul. Royal MICE provides turnkey AV, exhibition booths, and hotel logistics for international medical/veterinary gatherings in Türkiye.",
+    "hookTr": "Başkan ve Genel Sekreter mailleri (president@ / secretary@buiatrics.com) doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "Mailler: president@buiatrics.com, secretary@buiatrics.com | MX doğrulandı."
+  },
+  {
+    "id": "real-091",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 83,
+    "company": "European Society of Neuroradiology (ESNR)",
+    "country": "İsviçre (Regensdorf)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Avrupa–Asya Nöroradyoloji Kongresi",
+    "companySize": "İsviçre Merkezli Medikal Dernek",
+    "eventTitle": "48th ESNR Annual Meeting & 15th Asian-Oceanian Congress",
+    "eventDate": "17–21 Eylül 2025",
+    "venue": "İstanbul, Türkiye",
+    "whyTurkey": "Avrupa ve Asya-Okyanusya nöroradyoloji topluluklarını Türk Nöroradyoloji Derneği ile ortak buluşmada birleştirmek için İstanbul seçildi.",
+    "frequency": "Yıllık Kongre (2025 İstanbul)",
+    "contactName": "ESNR Central Office",
+    "contactTitle": "Congress Management",
+    "email": "info@esnr.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "ESNR Etkinlik Arşivi",
+        "url": "https://www.esnr.org/all_events"
+      }
+    ],
+    "productionNeed": "Yüksek çözünürlüklü tıbbi görüntüleme LED duvarları, simultane ve fuar standları",
+    "hookAr": "Hello ESNR Team, following your joint 48th Annual Meeting in Istanbul, Royal MICE can support any future ESNR training courses or regional symposia in Türkiye.",
+    "hookTr": "2025'te Avrupa+Asya ortak kongresini İstanbul'da yapmış; MX: Microsoft 365 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "MX: Microsoft 365."
+  },
+  {
+    "id": "real-092",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 83,
+    "company": "Kawan Food Mfg. Sdn Bhd (WorldFood 2026 Malaysia)",
+    "country": "Malezya",
+    "language": "İngilizce / Malayca",
+    "segment": "P1-YABANCI",
+    "vertical": "Helal Gıda Üretimi (WorldFood Katılımcısı)",
+    "companySize": "Orta-Üst Ölçekli Malezyalı Üretici",
+    "eventTitle": "WorldFood İstanbul 2026 (Hall 2, Stand 2462)",
+    "eventDate": "15–18 Aralık 2026 (9 Gün Sonra İstanbul'da!)",
+    "venue": "İstanbul Fuar Merkezi (İFM)",
+    "whyTurkey": "Türkiye ve MENA bölgesine helal dondurulmuş gıda ihracatı için İFM'de stant açıyor.",
+    "frequency": "Uluslararası Fuar Katılımı",
+    "contactName": "Kawan Export & Marketing",
+    "contactTitle": "International Trade",
+    "email": "info@kawanfood.com",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "WorldFood 2026 Profili",
+        "url": "https://worldfood-istanbul.com/en/exhibitor-311199-2026.info"
+      },
+      {
+        "label": "Kawan Food İletişim",
+        "url": "https://kawanfood.com/contact-us/"
+      }
+    ],
+    "productionNeed": "Fuar haftası stant video/fotoğraf çekimi, otel konaklama ve alıcı buluşması",
+    "hookAr": "Hello Kawan Food Team, welcome to Istanbul for WorldFood (Hall 2, Stand 2462). Royal MICE provides local exhibition photography/video, translation, and hotel/meeting logistics in Istanbul.",
+    "hookTr": "Tel: +603 3099 1188 | MX: Microsoft 365 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "Alternatif: wecare@kawanfood.com | MX: Microsoft 365."
   },
   {
     "id": "real-012",
@@ -1317,7 +2339,9 @@
     "hookAr": "Hello Research Fora Team, we see you host multiple conferences every month at Nippon Hotel Istanbul. We can lower your local AV, printing, and hotel coordination costs in Istanbul.",
     "hookTr": "Sadece Aralık 2026'da İstanbul'da 6+ konferans açmışlar. Düzenli yerel taşeron/partnerlik için çok uygun.",
     "status": "Doğrulandı",
-    "notes": "Tel: +91 90780 53939 | MX: Google Workspace doğrulandı."
+    "notes": "Tel: +91 90780 53939 | MX: Google Workspace doğrulandı.",
+    "whyTurkey": "Avrupa–Asya–MENA ortak buluşma üssü, güçlü 5★ kongre otelleri ve rekabetçi etkinlik maliyeti.",
+    "isForeign5Y": true
   },
   {
     "id": "real-013",
@@ -1353,7 +2377,9 @@
     "hookAr": "Merhaba, BREASTANBUL (Wyndham Grand Levent) ve EPC 2026 kongrelerinizdeki çok salonlu teknik ve çok dilli ihtiyaçlar için P1.9–P2.6 LED ve sahne partnerliği sunabiliriz.",
     "hookTr": "Arapça dahil 9 dilde konferans yapan medikal kongre ekibi; yüksek teknik prodüksiyon bütçeli.",
     "status": "Doğrulandı",
-    "notes": "Tel: +90 216 573 18 36 | ICVB üyesi PCO | MX doğrulandı."
+    "notes": "Tel: +90 216 573 18 36 | ICVB üyesi PCO | MX doğrulandı.",
+    "whyTurkey": "EPC Başkanı (2026): 'İstanbul Avrupa ile Asya'yı birleştirir ve tüm dünyayı ağırlar' + Acıbadem Üni. 100.000 m² kampüsü.",
+    "isForeign5Y": false
   },
   {
     "id": "real-014",
@@ -1389,7 +2415,9 @@
     "hookAr": "السلام عليكم دكتور أسامة، تابعنا إعلانكم للمؤتمر الطبي في إسطنبول، ويسعدنا في Royal MICE تقديم باقة التنظيم الكاملة في إسطنبول (القاعات، الشاشات، الترجمة، وحجوزات الفنادق).",
     "hookTr": "Meta Ad Library Arapça aramasında yakalanan aktif medikal konferans reklamı.",
     "status": "Yeni Keşif",
-    "notes": "Facebook sayfası üzerinden doğrudan iletişim kurulup WhatsApp alınacak."
+    "notes": "Facebook sayfası üzerinden doğrudan iletişim kurulup WhatsApp alınacak.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-056",
@@ -1425,7 +2453,123 @@
     "hookAr": "Hello Diana, we saw your keynote at World Halal Summit 2026 in Istanbul. If OneAgrix hosts an executive roundtable or B2B partner dinner in Istanbul next year, Royal MICE can handle the venue, AV, and logistics end-to-end.",
     "hookTr": "WHS 2026 PDF Sayfa 14'ten yakalanan İsviçreli CEO — sonraki İstanbul zirvesinde yan etkinlik için sıcak hedef.",
     "status": "Doğrulandı",
-    "notes": "MX: Zoho doğrulandı."
+    "notes": "MX: Zoho doğrulandı.",
+    "whyTurkey": "Avrupa–Asya–MENA ortak buluşma üssü, güçlü 5★ kongre otelleri ve rekabetçi etkinlik maliyeti.",
+    "isForeign5Y": true
+  },
+  {
+    "id": "real-093",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 82,
+    "company": "Power Root Mfg. / Alicafé (WorldFood 2026 Malaysia)",
+    "country": "Malezya",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "İçecek & Kahve (WorldFood İstanbul Katılımcısı)",
+    "companySize": "Orta-Üst Ölçekli Malezyalı Marka",
+    "eventTitle": "WorldFood İstanbul 2026 (Hall 3, Stand 3513)",
+    "eventDate": "15–18 Aralık 2026",
+    "venue": "İstanbul Fuar Merkezi (İFM)",
+    "whyTurkey": "Orta Doğu ve Türkiye pazarına yönelik kahve/içecek dağıtım ağını büyütmek için İFM'de yer alıyor.",
+    "frequency": "Uluslararası Fuar Katılımı",
+    "contactName": "Power Root Export Sales",
+    "contactTitle": "Export Sales",
+    "email": "sales@powerroot.com.my",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "WorldFood 2026 Profili",
+        "url": "https://worldfood-istanbul.com/en/exhibitor-366737-2026.info"
+      },
+      {
+        "label": "Power Root İletişim",
+        "url": "https://powerroot.com.my/contact/"
+      }
+    ],
+    "productionNeed": "Fuar medya çekimi, Arapça/Türkçe tercüman ve otel toplantı salonu",
+    "hookAr": "Hello Power Root / Alicafé Team, welcome to Istanbul for WorldFood (Hall 3, Stand 3513). Royal MICE supports international exhibitors with media coverage, translators, and VIP buyer dinners.",
+    "hookTr": "Tel: +607-386 6868 | MX doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "MX doğrulandı."
+  },
+  {
+    "id": "real-094",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 82,
+    "company": "FEBS (Federation of European Biochemical Societies)",
+    "country": "Birleşik Krallık (Cambridge)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Avrupa Biyokimya Kongresi (~2.000 Katılımcı)",
+    "companySize": "İngiltere Merkezli Bilimsel Federasyon",
+    "eventTitle": "49th FEBS Congress (2025)",
+    "eventDate": "5–9 Temmuz 2025",
+    "venue": "İstanbul (Türk Biyokimya Derneği & Evronas Events)",
+    "whyTurkey": "39 üye ülke arasında dönen 2.000 kişilik kongre, Türk Biyokimya Derneği ve yerel PCO Evronas ortaklığıyla İstanbul'da gerçekleşti.",
+    "frequency": "Yıllık Avrupa Rotasyonu (2025 İstanbul)",
+    "contactName": "Evronas Congress Secretariat / FEBS HQ",
+    "contactTitle": "Congress Management",
+    "email": "febs2025@evronas.com",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "49th FEBS Congress 2025",
+        "url": "https://2025.febscongress.org/"
+      },
+      {
+        "label": "FEBS Resmi Site",
+        "url": "https://www.febs.org/events/congress/"
+      }
+    ],
+    "productionNeed": "Çok salonlu bilimsel kongre AV/LED, poster alanları ve simultane taşeronluğu",
+    "hookAr": "Merhaba Evronas / FEBS Ekibi, İstanbul kongrelerinizdeki LED ekran, ses-ışık ve simultane altyapısında yerel teknik partner olarak destek verebiliriz.",
+    "hookTr": "Yerel PCO Evronas (febs2025@evronas.com, +90 212 296 0460) ve MX (Microsoft 365) doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +90 212 296 0460 | MX: Microsoft 365."
+  },
+  {
+    "id": "real-095",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 82,
+    "company": "European Society of Construction Law (ESCL)",
+    "country": "Avrupa (İtalya / Almanya / Hollanda)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Avrupa İnşaat Hukuku Konferansı & Genel Kurul",
+    "companySize": "Avrupa Mesleki Federasyonu",
+    "eventTitle": "ESCL Annual Conference & Workshop 2026 (+ 2023 İstanbul)",
+    "eventDate": "23–24 Ekim 2026 (2023 + 2026 İki Kez!)",
+    "venue": "İstanbul, Türkiye",
+    "whyTurkey": "2023 İstanbul etkinliğinin biletleri tamamen tükenince 2026 Yıllık Konferans ve Genel Kurul için tekrar İstanbul ve SCL Türkiye ortaklığı seçildi.",
+    "frequency": "3 Yılda 2 Kez İstanbul (2023 & 2026)",
+    "contactName": "Roberto Panetta / Yasemin Çetinel (SCL Türkiye)",
+    "contactTitle": "Chairman (İtalya) / President (SCL Türkiye)",
+    "email": "",
+    "emailVerified": false,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "ESCL 2026 İstanbul",
+        "url": "https://event.sclturkey.org/ESCL-2026/"
+      },
+      {
+        "label": "ESCL Resmi Site",
+        "url": "https://www.escl.org"
+      }
+    ],
+    "productionNeed": "Otel konferans salonu AV/LED, simultane çeviri ve Avrupalı hukukçular için gala/Boğaz yemeği",
+    "hookAr": "Hello Roberto & Yasemin, following the back-to-back success of ESCL in Istanbul (2023 & 2026), Royal MICE can handle full hotel production, AV, and VIP dinners for future workshops.",
+    "hookTr": "2023 bileti tükendiği için 2026'da tekrar İstanbul'a geldiler!",
+    "status": "Doğrulandı",
+    "notes": "Liderler: Roberto Panetta (İtalya), Stephanie Englert-Dougherty (Almanya), Evelien Bruggeman (Hollanda)."
   },
   {
     "id": "real-015",
@@ -1461,7 +2605,9 @@
     "hookAr": "Elif Hanım / Ufuk Bey merhaba, 19–23 Ocak 2027 IIFF fuarı kapsamında katılımcı firmaların özel stant, LED ekran ve Arap alıcı heyetleri için VIP otel/gala organizasyonlarında çözüm ortağınız olabiliriz.",
     "hookTr": "Genel Müdür Elif Kaya ve Avrupa Yakası Proje Satış Yöneticisi Ufuk Önder (+90 549 814 18 39) doğrudan doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Diğer mailler: ufukonder@tuyap.com.tr, gizembiyikli@tuyap.com.tr, bilgi@mosfed.com | MX: Microsoft 365."
+    "notes": "Diğer mailler: ufukonder@tuyap.com.tr, gizembiyikli@tuyap.com.tr, bilgi@mosfed.com | MX: Microsoft 365.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-057",
@@ -1497,7 +2643,9 @@
     "hookAr": "Dear Dr. Jinna, following your Halal Friendly Medical Tourism session at World Halal Summit Istanbul, Royal MICE can support your future medical tourism roadshows or delegate events in Istanbul.",
     "hookTr": "PDF'ten çıkarılan Chairman Dr. Mohamed Jinna; medikal turizm odağı nedeniyle İstanbul'da etkinlik yapma ihtimali yüksek.",
     "status": "Doğrulandı",
-    "notes": "Alternatif: enquiry@halalindia.co.in | MX doğrulandı."
+    "notes": "Alternatif: enquiry@halalindia.co.in | MX doğrulandı.",
+    "whyTurkey": "Avrupa–Asya–MENA ortak buluşma üssü, güçlü 5★ kongre otelleri ve rekabetçi etkinlik maliyeti.",
+    "isForeign5Y": true
   },
   {
     "id": "real-058",
@@ -1533,7 +2681,9 @@
     "hookAr": "السلام عليكم قسم التصدير في Regina (مصر)، أهلاً بكم في إسطنبول لمعرض WorldFood (جناح 2271B). نقدم لكم في Royal MICE خدمات التصوير، الترجمة، وحجوزات الفنادق في إسطنبول.",
     "hookTr": "İhracat departmanı iki doğrudan mobil hatla doğrulanmış: +201280359624, +201201991031.",
     "status": "Doğrulandı",
-    "notes": "Mobil 2: +20 120 199 1031."
+    "notes": "Mobil 2: +20 120 199 1031.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-059",
@@ -1565,7 +2715,119 @@
     "hookAr": "Burcu Hanım / Serkan Bey merhaba, yılda iki kez gerçekleştirdiğiniz bayi toplantılarınız için kendi LED ekran ve sahne/ışık altyapımızla anahtar teslim teknik destek sunabiliriz.",
     "hookTr": "2025'te 2 kez İstanbul'da bayi toplantısı düzenlemiş; YK Başkanı ve GM isimleri + operasyon@autoking.com.tr doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Tel: +90 216 305 62 80 | Mail 2: info@autoking.com.tr | MX: Microsoft 365."
+    "notes": "Tel: +90 216 305 62 80 | Mail 2: info@autoking.com.tr | MX: Microsoft 365.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
+  },
+  {
+    "id": "real-096",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 81,
+    "company": "AESOP (Assoc. of European Schools of Planning)",
+    "country": "İtalya (Torino — Politecnico di Torino)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Avrupa Şehircilik & Planlama Kongresi",
+    "companySize": "Avrupa Akademik Birliği",
+    "eventTitle": "37th AESOP Annual Congress 2025",
+    "eventDate": "7–11 Temmuz 2025",
+    "venue": "Yıldız Teknik Üniversitesi, İstanbul",
+    "whyTurkey": "Üye üniversiteler arasında dönen amiral gemisi kongre Yıldız Teknik Üniversitesi ortaklığıyla İstanbul'da yapıldı.",
+    "frequency": "Yıllık Kongre (2025 İstanbul)",
+    "contactName": "AESOP Secretariat General",
+    "contactTitle": "Congress Secretariat",
+    "email": "secretariat@aesop-planning.eu",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "AESOP 2025 İstanbul",
+        "url": "https://congress.aesop-planning.eu/event/1/overview"
+      },
+      {
+        "label": "AESOP Ana Portal",
+        "url": "https://aesop-planning.eu"
+      }
+    ],
+    "productionNeed": "Çoklu amfi ses/görüntü, poster panoları ve yabancı akademisyen konaklama/tur desteği",
+    "hookAr": "Hello AESOP Secretariat, following the 37th Congress in Istanbul, Royal MICE offers turnkey AV, translation, and hotel packages for any future European planning workshops in Türkiye.",
+    "hookTr": "İtalya merkezli Avrupa birliği — MX: Google Workspace doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "MX: Google Workspace."
+  },
+  {
+    "id": "real-097",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 81,
+    "company": "IAEE (Int'l Association for Energy Economics)",
+    "country": "ABD (Wilmington)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Küresel Enerji Ekonomisi Konferansı (~500 Katılımcı)",
+    "companySize": "ABD Merkezli Uluslararası Birlik",
+    "eventTitle": "45th IAEE International Conference",
+    "eventDate": "25–28 Haziran 2024",
+    "venue": "Boğaziçi Üniversitesi, İstanbul",
+    "whyTurkey": "Türkiye Enerji Ekonomisi Derneği (TRAEE) iş birliğiyle ~500 küresel enerji uzmanı ve araştırmacısını Boğaziçi'nde topladı.",
+    "frequency": "Yıllık Global Konferans (2024 İstanbul)",
+    "contactName": "IAEE Operations Team",
+    "contactTitle": "Conference Operations",
+    "email": "support@iaee.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "IAEE Resmi İletişim",
+        "url": "https://iaee.org/contact"
+      }
+    ],
+    "productionNeed": "Üniversite/otel hibrit sahne LED, ses sistemi ve enerji delegasyonları otel lojistiği",
+    "hookAr": "Hello IAEE Team, following the 45th IAEE Conference in Istanbul, Royal MICE can support any upcoming MENA or Eurasian energy conferences with full Istanbul AV and hotel logistics.",
+    "hookTr": "Tel: +1 216-464-5365 | MX: Microsoft 365 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +1 216 464 5365 | MX: Microsoft 365."
+  },
+  {
+    "id": "real-098",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 81,
+    "company": "Bindewald Nützel Specialmalt (WorldFood 2026 Germany)",
+    "country": "Almanya",
+    "language": "Almanca / İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Gıda Bileşenleri (WorldFood İstanbul Katılımcısı)",
+    "companySize": "Orta Ölçekli Alman Üretici",
+    "eventTitle": "WorldFood İstanbul 2026 (Hall 4, Stand 4033)",
+    "eventDate": "15–18 Aralık 2026",
+    "venue": "İstanbul Fuar Merkezi (İFM)",
+    "whyTurkey": "Türk ve Orta Doğu gıda üreticilerine tedarik için İFM'de stant açıyor.",
+    "frequency": "Uluslararası Fuar Katılımı",
+    "contactName": "Export & Sales Team",
+    "contactTitle": "International Sales",
+    "email": "info@nuetzel-muehle.de",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "WorldFood 2026 Profili",
+        "url": "https://worldfood-istanbul.com/en/exhibitor-357034-2026.info"
+      },
+      {
+        "label": "Resmi İletişim",
+        "url": "https://bnspecialmalt.com/kontakt/"
+      }
+    ],
+    "productionNeed": "Fuar haftası tercüman, transfer ve B2B müşteri toplantısı lojistiği",
+    "hookAr": "Hello Bindewald Nützel Team, welcome to WorldFood Istanbul (Stand 4033). Royal MICE supports German exhibitors with local translation, stand media, and hotel logistics.",
+    "hookTr": "Alman firma — Tel: +49 9196 33198-0 | MX: Microsoft 365 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "Tel: +49 9196 33198-0 | MX: Microsoft 365."
   },
   {
     "id": "real-016",
@@ -1601,7 +2863,9 @@
     "hookAr": "Merhaba, 3–6 Şubat 2027 IFCO fuarı için podyum LED ekran, sahne/ışık ve yabancı alım heyetleri konaklama desteği konusunda Royal MICE çözümlerimizi paylaşmak isteriz.",
     "hookTr": "Resmi sitede doğrudan wa.me/905338947671 WhatsApp hattı + 3 ek mobil hat (+905338947672/73/74) mevcut.",
     "status": "Doğrulandı",
-    "notes": "Alternatif mobil hatlar: +905338947672, +905338947673, +905338947674."
+    "notes": "Alternatif mobil hatlar: +905338947672, +905338947673, +905338947674.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-036",
@@ -1633,7 +2897,9 @@
     "hookAr": "Merhaba TÜYAFED Ekibi, İFM'deki ITS Istanbul Teknoloji ve İhracat Zirvesi'nin 2027 edisyonu için sahne LED, stant ve uluslararası heyet lojistiği teklifimizi paylaşmak isteriz.",
     "hookTr": "Yıllık 3. edisyonunu İFM'de yapan federasyon zirvesi — MX doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "MX: mx01.vargonen.net doğrulandı."
+    "notes": "MX: mx01.vargonen.net doğrulandı.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-060",
@@ -1665,7 +2931,9 @@
     "hookAr": "Merhaba, Aralık 2026 workshop seriniz ve 2027 büyük otel eğitimleriniz için canlı klinik görüntü aktarımı, LED ekran ve yabancı katılımcı otel/transfer çözümleri sunabiliriz.",
     "hookTr": "Aralık 2026'da 3 ayrı workshop düzenleyen aktif akademi; +90 555 171 21 42 ve Google Workspace MX doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Tel/Mobil: +90 555 171 21 42 | MX: Google Workspace."
+    "notes": "Tel/Mobil: +90 555 171 21 42 | MX: Google Workspace.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-061",
@@ -1697,7 +2965,157 @@
     "hookAr": "Merhaba, Wyndham Grand'daki Holistik Estetik Kongresi gibi medikal etkinliklerinizde özel stant tasarımı, LED ekran ve hekim lansman organizasyonu desteği verebiliriz.",
     "hookTr": "Doğrudan GSM hatları (+90 533 342 24 53 / +90 533 051 33 45) ve MX doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "GSM 2: +90 533 051 33 45 | Sabit: +90 212 445 34 24."
+    "notes": "GSM 2: +90 533 051 33 45 | Sabit: +90 212 445 34 24.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
+  },
+  {
+    "id": "real-099",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 80,
+    "company": "IFLA (Int'l Federation of Landscape Architects)",
+    "country": "Fransa / Belçika",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Dünya Peyzaj Mimarlığı Kongresi",
+    "companySize": "Uluslararası Meslek Federasyonu",
+    "eventTitle": "60th IFLA World Congress 2024",
+    "eventDate": "4–6 Eylül 2024",
+    "venue": "İstanbul, Türkiye",
+    "whyTurkey": "60. Dünya Kongresini küresel mimarları İstanbul'da buluşturarak gerçekleştirdi.",
+    "frequency": "Yıllık Dünya Kongresi (2024 İstanbul)",
+    "contactName": "IFLA Secretariat",
+    "contactTitle": "Federation Administration",
+    "email": "info@iflaworld.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "IFLA İletişim",
+        "url": "https://www.iflaworld.com/contact"
+      }
+    ],
+    "productionNeed": "Kongre salonu LED, sergi alanları ve gala yemeği prodüksiyonu",
+    "hookAr": "Hello IFLA Team, following the 60th IFLA World Congress in Istanbul, Royal MICE is available for any future Mediterranean/European regional symposia in Türkiye.",
+    "hookTr": "Tel: +33 1 59 35 10 34 | MX: Google Workspace doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "Alternatif: admin@iflaworld.org | MX: Google Workspace."
+  },
+  {
+    "id": "real-100",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 80,
+    "company": "SIU (Société Internationale d'Urologie)",
+    "country": "Kanada (Montreal)",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Dünya Üroloji Kongresi",
+    "companySize": "Kanada Merkezli Global Tıp Derneği",
+    "eventTitle": "43rd Congress of the Société Internationale d'Urologie",
+    "eventDate": "11–14 Ekim 2023",
+    "venue": "İstanbul (ICVB Destekli)",
+    "whyTurkey": "Uluslararası ürologları EACCME akrediteli yıllık kongrede bir araya getirmek için İstanbul seçildi.",
+    "frequency": "Yıllık Dünya Kongresi (2023 İstanbul)",
+    "contactName": "SIU Communications & Events",
+    "contactTitle": "Congress Management",
+    "email": "communications@siu-urology.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "SIU Resmi Portal",
+        "url": "https://www.siu-urology.org"
+      },
+      {
+        "label": "ICVB Desteklenen Kongre",
+        "url": "https://www.icvb.org.tr/supported-congresses/"
+      }
+    ],
+    "productionNeed": "Medikal kongre çok salonlu AV, LED ekranlar ve canlı cerrahi görüntü aktarımı",
+    "hookAr": "Hello SIU Team, following your 43rd Congress in Istanbul, Royal MICE can support any future SIU regional workshops or symposia in Türkiye/MENA.",
+    "hookTr": "Tel: +1 514 875-5665 | MX: Microsoft 365 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "MX: Microsoft 365."
+  },
+  {
+    "id": "real-101",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 80,
+    "company": "İstisu Mineral Water Plant LLC (WorldFood 2026)",
+    "country": "Azerbaycan",
+    "language": "Azerbaycan Türkçesi / İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "İçecek Üretimi (WorldFood Katılımcısı)",
+    "companySize": "Orta Ölçekli Azerbaycanlı Firma",
+    "eventTitle": "WorldFood İstanbul 2026 (Hall 3, Stand 3512)",
+    "eventDate": "15–18 Aralık 2026",
+    "venue": "İstanbul Fuar Merkezi (İFM)",
+    "whyTurkey": "Türkiye ve uluslararası dağıtım ortaklarıyla buluşmak üzere İFM'de stant açıyor.",
+    "frequency": "Uluslararası Fuar Katılımı",
+    "contactName": "İstisu Export & PR",
+    "contactTitle": "Business Development",
+    "email": "info@istisu.com",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "WorldFood 2026 Profili",
+        "url": "https://worldfood-istanbul.com/en/exhibitor-369682-2026.info"
+      },
+      {
+        "label": "İstisu Resmi Site",
+        "url": "https://www.istisu.com/en"
+      }
+    ],
+    "productionNeed": "Fuar haftası medya prodüksiyonu, otel konaklama ve B2B akşam yemeği",
+    "hookAr": "Salam İstisu komandası, 15–18 dekabr WorldFood İstanbul sərgisində uğurlar! Stend çəkilişi və otel/tədbir dəstəyi üçün Royal MICE yanınızdadır.",
+    "hookTr": "info@istisu.com | MX doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "MX doğrulandı."
+  },
+  {
+    "id": "real-102",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 80,
+    "company": "PT Aneka Coffee Industry (WorldFood 2026 Indonesia)",
+    "country": "Endonezya",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Kahve Üretimi (WorldFood Katılımcısı)",
+    "companySize": "Orta Ölçekli Endonezyalı Üretici",
+    "eventTitle": "WorldFood İstanbul 2026 (Hall 2, Stand 2051B)",
+    "eventDate": "15–18 Aralık 2026",
+    "venue": "İstanbul Fuar Merkezi (İFM)",
+    "whyTurkey": "Avrupa ve Orta Doğu kahve alıcılarına açılmak için İstanbul WorldFood'da stant kuruyor.",
+    "frequency": "Uluslararası Fuar Katılımı",
+    "contactName": "Aneka Export Team",
+    "contactTitle": "International Trade",
+    "email": "info@anekacoffee.com",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "WorldFood 2026 Profili",
+        "url": "https://worldfood-istanbul.com/en/exhibitor-367546-2026.info"
+      },
+      {
+        "label": "Aneka Coffee",
+        "url": "https://www.anekacoffee.com"
+      }
+    ],
+    "productionNeed": "Fuar tercümanı, otel/transfer ve tanıtım çekimi",
+    "hookAr": "Hello Aneka Coffee Team, welcome to WorldFood Istanbul (Hall 2, Stand 2051B). Royal MICE supports Indonesian exhibitors with translators, photography, and hotel logistics.",
+    "hookTr": "info@anekacoffee.com | MX: Microsoft 365 doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "MX: Microsoft 365."
   },
   {
     "id": "real-017",
@@ -1733,7 +3151,9 @@
     "hookAr": "Hello Nexus Team, congratulations on launching the 2nd Global Impact Summit in Istanbul (April 2027). Royal MICE handles full Istanbul delegate accommodation, transfers, and conference AV/LED production.",
     "hookTr": "4 günlük yabancı katılımcılı zirve — Nisan 2027 öncesi otel + salon + teknik paket için tam zamanı.",
     "status": "Doğrulandı",
-    "notes": "Alternatif: support@nexuspolicyinstitute.org | MX doğrulandı."
+    "notes": "Alternatif: support@nexuspolicyinstitute.org | MX doğrulandı.",
+    "whyTurkey": "Avrupa–Asya–MENA ortak buluşma üssü, güçlü 5★ kongre otelleri ve rekabetçi etkinlik maliyeti.",
+    "isForeign5Y": true
   },
   {
     "id": "real-018",
@@ -1769,7 +3189,9 @@
     "hookAr": "Merhaba ICA Events Ekibi, WorldFood ve EMITT 2027 kapsamındaki konferans sahneleri, LED ekran ve yabancı/Arap katılımcı stant-otel ihtiyaçlarında çözüm ortağı olmak isteriz.",
     "hookTr": "WorldFood listesinde Mısır, Irak gibi ülkelerden katılımcılar da mevcut — hem ICA'ya hem katılımcı firmalara ulaşılabilir.",
     "status": "Doğrulandı",
-    "notes": "Tel: +90 212 266 70 10, +90 212 291 83 10 | MX: Microsoft 365."
+    "notes": "Tel: +90 212 266 70 10, +90 212 291 83 10 | MX: Microsoft 365.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-037",
@@ -1805,7 +3227,9 @@
     "hookAr": "Merhaba Serenas & IFOS Ekibi, ICC ve İstanbul kongrelerinizdeki çok salonlu LED, ses-ışık ve simultane altyapısında yerel teknik taşeron olarak destek sunabiliriz.",
     "hookTr": "Tel: +90 312 440 50 11 | ICVB destekli büyük kongre PCO'su | MX doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Koordinatör: Prof. Metin Önerci."
+    "notes": "Koordinatör: Prof. Metin Önerci.",
+    "whyTurkey": "IFOS resmi daveti: 4 saatlik uçuşla ~70 ülke ve 2 milyar insana erişim, e-vize kolaylığı ve ICC çevresinde 30.000 otel odası.",
+    "isForeign5Y": true
   },
   {
     "id": "real-062",
@@ -1837,7 +3261,9 @@
     "hookAr": "Merhaba Z Event Ekibi, Wyndham Grand'daki Holistik Estetik Kongresi ve sonraki organizasyonlarınız için LED ekran ve teknik prodüksiyon partnerliği sunabiliriz.",
     "hookTr": "Tel: +90 212 323 51 00 | MX: Microsoft 365 doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Kongre katılımcısı üzerinden çapraz bulunan organizatör."
+    "notes": "Kongre katılımcısı üzerinden çapraz bulunan organizatör.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-063",
@@ -1873,7 +3299,43 @@
     "hookAr": "Hi Soumaya, loved your talk at World Halal Summit Istanbul. Royal MICE can handle your future Istanbul retreats, VIP group dinners, and venue logistics seamlessly.",
     "hookTr": "WHS 2026 PDF Sayfa 14'ten çıkarılan İngiltere merkezli Director — İstanbul grup ve etkinlikleri için potansiyel partner.",
     "status": "Yeni Keşif",
-    "notes": "Resmi site iletişim formu / LinkedIn üzerinden ulaşılacak."
+    "notes": "Resmi site iletişim formu / LinkedIn üzerinden ulaşılacak.",
+    "whyTurkey": "Avrupa–Asya–MENA ortak buluşma üssü, güçlü 5★ kongre otelleri ve rekabetçi etkinlik maliyeti.",
+    "isForeign5Y": true
+  },
+  {
+    "id": "real-103",
+    "isTemplate": false,
+    "isForeign5Y": true,
+    "score": 79,
+    "company": "IVR 2026 (Int'l Assoc. for Philosophy of Law)",
+    "country": "Uluslararası",
+    "language": "İngilizce",
+    "segment": "P1-YABANCI",
+    "vertical": "Dünya Hukuk Felsefesi Kongresi",
+    "companySize": "Uluslararası Akademik Birlik",
+    "eventTitle": "32nd IVR World Congress",
+    "eventDate": "28 Haziran – 3 Temmuz 2026",
+    "venue": "Kadir Has Üniversitesi, İstanbul",
+    "whyTurkey": "Kadir Has Üniversitesi ve TÜBİTAK desteğiyle 32. Dünya Kongresini İstanbul'da gerçekleştirdi.",
+    "frequency": "2 Yılda 1 Dünya Kongresi (2026 İstanbul)",
+    "contactName": "IVR 2026 Istanbul Secretariat",
+    "contactTitle": "Local Organizing Committee",
+    "email": "info@ivr2026istanbul.org",
+    "emailVerified": true,
+    "whatsapp": "",
+    "waBusiness": false,
+    "sources": [
+      {
+        "label": "IVR 2026 Resmi Portal",
+        "url": "https://ivr2026istanbul.org/"
+      }
+    ],
+    "productionNeed": "Çoklu salon AV, simultane çeviri ve uluslararası akademisyen otel/tur lojistiği",
+    "hookAr": "Hello IVR 2026 Secretariat, Royal MICE provides local AV, LED, simultaneous translation, and hotel packages for international academic congresses in Istanbul.",
+    "hookTr": "info@ivr2026istanbul.org | MX doğrulandı.",
+    "status": "Doğrulandı",
+    "notes": "MX doğrulandı."
   },
   {
     "id": "real-019",
@@ -1909,7 +3371,9 @@
     "hookAr": "Hello Advent Group Team, we saw your Access Masters event at Sofitel Istanbul Taksim and would love to support your 2027 Istanbul MBA/Masters tour with local setup, AV, and hostesses.",
     "hookTr": "Yılda birkaç kez İstanbul 5★ otellerinde düzenli B2B eğitim turu yapan yabancı organizatör.",
     "status": "Yeni Keşif",
-    "notes": "Resmi site contact formu / LinkedIn üzerinden Events Coordinator ismi netleştirilecek."
+    "notes": "Resmi site contact formu / LinkedIn üzerinden Events Coordinator ismi netleştirilecek.",
+    "whyTurkey": "Avrupa–Asya–MENA ortak buluşma üssü, güçlü 5★ kongre otelleri ve rekabetçi etkinlik maliyeti.",
+    "isForeign5Y": true
   },
   {
     "id": "real-020",
@@ -1945,7 +3409,9 @@
     "hookAr": "Merhaba TG Expo Ekibi, İstanbul'daki fuar ve B2B alım heyeti organizasyonlarınızda stant, LED ekran ve Arapça/İngilizce saha lojistiği desteği sunabiliriz.",
     "hookTr": "ExpoinTurkey listesinden çekilip MX ve telefonla doğrulandı (+90 216 338 45 24).",
     "status": "Doğrulandı",
-    "notes": "Tel: +90 216 338 45 24 / 25 | MX: Microsoft 365."
+    "notes": "Tel: +90 216 338 45 24 / 25 | MX: Microsoft 365.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-038",
@@ -1977,7 +3443,9 @@
     "hookAr": "Merhaba Ondokuz Ekibi, İstanbul'daki kurumsal bayi toplantısı ve otomobil lansmanlarınızda P1.9–P3.9 akıllı LCD monitörlü LED ekran ve sahne/ışık stoklarımızla teknik partneriniz olabiliriz.",
     "hookTr": "Otomotiv bayi toplantılarına doğrudan kendi LED/ses/sahne ekipmanınızı kiralama (B2B partnerlik) fırsatı. Tel: +90 216 318 03 19.",
     "status": "Doğrulandı",
-    "notes": "MX: Google Workspace doğrulandı."
+    "notes": "MX: Google Workspace doğrulandı.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-064",
@@ -2009,7 +3477,9 @@
     "hookAr": "Merhaba Nurederm Ekibi, medikal estetik kongrelerindeki stant ihtiyaçlarınız ve bayi/hekim lansmanlarınız için Royal MICE olarak çözüm ortağı olabiliriz.",
     "hookTr": "Tel: +90 850 255 15 90 | MX: Microsoft 365 doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Wyndham Grand kongre katılımcısı."
+    "notes": "Wyndham Grand kongre katılımcısı.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-065",
@@ -2045,7 +3515,9 @@
     "hookAr": "السلام عليكم مجموعة بدوي (مصر)، نرحب بكم في إسطنبول بمعرض WorldFood (جناح 2171C) ونسعد بدعمكم بالترجمة والفنادق والفعاليات الجانبية.",
     "hookTr": "Tel: +202 44 810 679 | 15 Aralık'ta İFM Hall 2'de.",
     "status": "Yeni Keşif",
-    "notes": "Fuar haftası ulaşılacak Mısırlı katılımcı."
+    "notes": "Fuar haftası ulaşılacak Mısırlı katılımcı.",
+    "whyTurkey": "Arap/MENA yatırımcı ve katılımcılar için vizesiz/kolay erişim, 4 saat uçuş ve İstanbul'un İslami/Arapça iş altyapısı.",
+    "isForeign5Y": true
   },
   {
     "id": "real-021",
@@ -2085,7 +3557,9 @@
     "hookAr": "Fatih Bey merhaba, Luma'daki düzenli AI ve Spacefast buluşmalarınızın daha büyük salonlara/zirvelere taşındığı etkinliklerde LED, ses-ışık ve medya prodüksiyon desteği verebiliriz.",
     "hookTr": "Kurucu adı (Fatih Güner) ve hey@komunite.com.tr maili Luma + resmi site üzerinden doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "MX: Google Workspace doğrulandı."
+    "notes": "MX: Google Workspace doğrulandı.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-039",
@@ -2117,7 +3591,9 @@
     "hookAr": "Merhaba TÜYİD Ekibi, Yatırımcı İlişkileri Zirveniz ve yıl içi seminer/roadshow buluşmalarınız için İstanbul'da anahtar teslim teknik prodüksiyon ve mekan çözümleri sunabiliriz.",
     "hookTr": "Tel: +90 212 705 62 84 | MX doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Yıllık Yatırımcı İlişkileri Zirvesi ve düzenli seminerler yapıyor."
+    "notes": "Yıllık Yatırımcı İlişkileri Zirvesi ve düzenli seminerler yapıyor.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-066",
@@ -2149,7 +3625,9 @@
     "hookAr": "Seyhan Bey merhaba, geleneksel TEM bayi toplantınızın bir sonraki edisyonu için otel salonu, LED ekran ve teknik prodüksiyon paketlerimizi sunmak isteriz.",
     "hookTr": "Kurucu Ortak Seyhan İstanbullu + tum@tumelektronik.com + +90 216 394 25 25 doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "MX: Doruknet doğrulandı."
+    "notes": "MX: Doruknet doğrulandı.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-022",
@@ -2185,7 +3663,9 @@
     "hookAr": "Merhaba, 23–26 Şubat 2027 Exposhipping Istanbul kapsamındaki seminer sahneleri, LED ekran ve katılımcı firma stant/otel ihtiyaçları için Royal MICE ile çalışabilirsiniz.",
     "hookTr": "Tel: +90 850 309 95 53 | MX: Microsoft 365 doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Orta ölçekli uzmanlaşmış fuarcılık şirketi."
+    "notes": "Orta ölçekli uzmanlaşmış fuarcılık şirketi.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-023",
@@ -2221,7 +3701,9 @@
     "hookAr": "Merhaba 3İK Ekibi, Global Career Summit için İstanbul'da anahtar teslim sahne, LED ekran ve medya prodüksiyon partnerliği sunabiliriz.",
     "hookTr": "Tel: +90 212 211 11 93 | Alternatif mail: info@3ik.org | MX: Google Workspace.",
     "status": "Doğrulandı",
-    "notes": "Orta ölçekli, dışarıdan teknik destek almaya açık yapı."
+    "notes": "Orta ölçekli, dışarıdan teknik destek almaya açık yapı.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-024",
@@ -2257,7 +3739,9 @@
     "hookAr": "Merhaba FounderN Ekibi, yıl sonu ve 2027 buluşmalarınızda sahne teknik altyapısı ve medya çekimi konusunda çözüm ortağınız olabiliriz.",
     "hookTr": "Her ay düzenli fiziksel etkinlik yapan topluluk — MX doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Luma'dan yakalanan düzenli aylık buluşma serisi."
+    "notes": "Luma'dan yakalanan düzenli aylık buluşma serisi.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   },
   {
     "id": "real-025",
@@ -2293,6 +3777,8 @@
     "hookAr": "Merhaba helo.land Ekibi, Şişli'deki Growth Night ve sonraki yatırımcı buluşmalarınızda teknik ses/görüntü ve mekan koordinasyonu desteği sunabiliriz.",
     "hookTr": "MX: Google Workspace doğrulandı.",
     "status": "Doğrulandı",
-    "notes": "Luma İstanbul üzerinden keşfedildi."
+    "notes": "Luma İstanbul üzerinden keşfedildi.",
+    "whyTurkey": "İstanbul'daki bayi ağı, sektörel fuar ekosistemi ve yıllık kurumsal toplantı geleneği.",
+    "isForeign5Y": false
   }
 ]

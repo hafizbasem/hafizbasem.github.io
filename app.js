@@ -297,7 +297,8 @@ async function initLeads() {
             prev.contactName !== fl.contactName ||
             prev.whatsapp !== fl.whatsapp ||
             prev.email !== fl.email ||
-            prev.notes !== fl.notes
+            prev.notes !== fl.notes ||
+            prev.whyTurkey !== fl.whyTurkey
           ) {
             savedMap.set(fl.id, { ...fl, status: prev.status || fl.status });
             changed = true;
@@ -327,6 +328,13 @@ async function initLeads() {
   saveLeads();
 }
 
+function inferWhyTurkey(l) {
+  if (l.whyTurkey) return l.whyTurkey;
+  if (l.segment === 'P0-ARAP') return 'Arap/MENA yatırımcı ve heyetler için vizesiz/kolay erişim, 4 saat uçuş ve İslami/Arapça iş altyapısı.';
+  if (l.segment === 'P1-YABANCI') return 'Avrupa-Asya-MENA ortak buluşma üssü (4 saatlik uçuş çemberi), güçlü kongre otelleri ve rekabetçi döviz maliyeti.';
+  return 'İstanbul merkezli bayi ağı, fuar ekosistemi ve yıllık kurumsal toplantı geleneği.';
+}
+
 function cleanPhone(phone) {
   return String(phone || '').replace(/[^\d]/g, '');
 }
@@ -349,15 +357,20 @@ function getFilteredLeads() {
   const st = $('#filterStatus').value;
   const minScore = Number($('#filterMinScore').value) || 0;
   const waOnly = $('#filterWaOnly').checked;
+  const foreign5YOnly = $('#filterForeign5Y').checked;
 
   const filtered = leads.filter((l) => {
     if (seg !== 'ALL' && l.segment !== seg) return false;
     if (st !== 'ALL' && l.status !== st) return false;
     if ((Number(l.score) || 0) < minScore) return false;
     if (waOnly && !l.waBusiness) return false;
+    if (foreign5YOnly) {
+      const isForeign = l.segment === 'P0-ARAP' || l.segment === 'P1-YABANCI' || l.isForeign5Y === true;
+      if (!isForeign) return false;
+    }
     if (q) {
       const hay = [
-        l.company, l.country, l.language, l.vertical, l.eventTitle, l.venue,
+        l.company, l.country, l.language, l.vertical, l.eventTitle, l.venue, l.whyTurkey,
         l.contactName, l.contactTitle, l.email, l.whatsapp, l.productionNeed,
         l.hookTr, l.hookAr, (l.sources || []).map((s) => s.label).join(' ')
       ].join(' ').toLowerCase();
@@ -398,7 +411,7 @@ function renderTable() {
   $('#visibleCountInfo').textContent = `${list.length} / ${leads.length} firma gösteriliyor`;
 
   if (list.length === 0) {
-    tbody.innerHTML = `<tr><td colspan="15" style="text-align:center; padding:32px; color:var(--muted);">
+    tbody.innerHTML = `<tr><td colspan="16" style="text-align:center; padding:32px; color:var(--muted);">
       Eşleşen kayıt yok. Yeni firma ekleyebilir veya CSV/JSON içe aktarabilirsiniz.
     </td></tr>`;
     return;
@@ -434,6 +447,7 @@ function renderTable() {
         <span class="cell-title">${esc(l.eventTitle)}</span>
         <span class="cell-sub">${esc(l.venue)} · ${esc(l.eventDate || '')}</span>
       </td>
+      <td><span class="cell-sub" style="color:#e2e8f0;">${esc(l.whyTurkey || inferWhyTurkey(l))}</span></td>
       <td><span class="badge badge-emerald">${esc(l.frequency || '1-2x/yıl')}</span></td>
       <td>
         <span class="cell-title">${esc(l.contactName)}</span>
@@ -619,6 +633,7 @@ window.openDrawer = (id) => {
         <span>Etkinlik</span><strong>${esc(l.eventTitle)}</strong>
         <span>Tarih / Mekan</span><strong>${esc(l.venue)} (${esc(l.eventDate || '-')})</strong>
         <span>Tekrar Sıklığı</span><strong>${esc(l.frequency || '-')}</strong>
+        <span>Nasıl &amp; Neden TR?</span><strong>${esc(l.whyTurkey || inferWhyTurkey(l))}</strong>
       </div>
     </div>
 
@@ -683,14 +698,14 @@ function closeDrawer() {
 function exportCsv() {
   const headers = [
     'Skor', 'Firma Adı', 'Ülke', 'Dil', 'Segment', 'Dikey', 'Ölçek',
-    'Etkinlik Adı', 'Tarih', 'Mekan', 'Tekrar', 'İlgili Kişi', 'Unvan',
+    'Etkinlik Adı', 'Tarih', 'Mekan', 'Nasıl & Neden Türkiye', 'Tekrar', 'İlgili Kişi', 'Unvan',
     'E-posta', 'WhatsApp', 'WA Business', 'OSINT Kaynakları', 'Prodüksiyon İhtiyacı',
     'Durum', 'Satış Kancası (TR)', 'Mesaj Taslağı (AR/EN)', 'Notlar'
   ];
   const csvEsc = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
   const rows = getFilteredLeads().map((l) => [
     l.score, l.company, l.country, l.language, l.segment, l.vertical, l.companySize,
-    l.eventTitle, l.eventDate, l.venue, l.frequency, l.contactName, l.contactTitle,
+    l.eventTitle, l.eventDate, l.venue, l.whyTurkey || inferWhyTurkey(l), l.frequency, l.contactName, l.contactTitle,
     l.email, l.whatsapp, l.waBusiness ? 'Evet' : 'Hayır',
     (l.sources || []).map((s) => `${s.label} (${s.url})`).join(' | '),
     l.productionNeed, l.status, l.hookTr, l.hookAr, l.notes
@@ -800,7 +815,7 @@ $$('.nav-tab').forEach((btn) => {
   });
 });
 
-['#searchInput', '#filterSegment', '#filterStatus', '#filterWaOnly'].forEach((id) => {
+['#searchInput', '#filterSegment', '#filterStatus', '#filterWaOnly', '#filterForeign5Y'].forEach((id) => {
   $(id).addEventListener('input', renderTable);
   $(id).addEventListener('change', renderTable);
 });
@@ -873,6 +888,7 @@ $('#leadForm').addEventListener('submit', (e) => {
     eventTitle: fd.get('eventTitle'),
     eventDate: 'Yeni Kayıt',
     venue: fd.get('venue'),
+    whyTurkey: fd.get('whyTurkey') || '',
     frequency: fd.get('frequency'),
     contactName: fd.get('contactName'),
     contactTitle: fd.get('contactTitle'),

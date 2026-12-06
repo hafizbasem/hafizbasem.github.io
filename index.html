@@ -103,6 +103,11 @@
           <span>Sadece WA Business</span>
         </label>
 
+        <label class="check-pill" style="border-color: rgba(212, 175, 55, 0.45); color: var(--gold);">
+          <input type="checkbox" id="filterForeign5Y" />
+          <span>Yurt Dışı Kurumlar (Son 5 Yıl 2021–2026)</span>
+        </label>
+
         <button id="btnClearTemplates" class="btn btn-danger-soft" title="Örnek şablon satırlarını temizle">Şablonları Temizle</button>
         <button id="btnResetDemo" class="btn btn-ghost btn-sm" title="Varsayılan şablonları geri yükle">Sıfırla</button>
       </div>
@@ -119,6 +124,7 @@
               <th class="sortable" data-sort="segment">Segment ⇅</th>
               <th>Dikey / Sektör</th>
               <th class="sortable" data-sort="eventTitle">İstanbul Etkinlik Kanıtı &amp; Mekan ⇅</th>
+              <th>Nasıl &amp; Neden Türkiye?</th>
               <th>Tekrar</th>
               <th class="sortable" data-sort="contactName">İlgili Kişi &amp; Unvan ⇅</th>
               <th>E-posta (MX)</th>
@@ -221,6 +227,7 @@
           <label>Ölçek (Çalışan) <input name="companySize" placeholder="Örn: 45 çalışan" /></label>
           <label>İstanbul Etkinlik Adı * <input required name="eventTitle" placeholder="Örn: Istanbul Investors Night" /></label>
           <label>Tarih &amp; Mekan * <input required name="venue" placeholder="Örn: CVK Park Bosphorus (2026-09)" /></label>
+          <label>Nasıl &amp; Neden Türkiye? <input name="whyTurkey" placeholder="Örn: Vizesiz Arap/Avrasya merkezi, 4 saat uçuş" /></label>
           <label>Tekrar Sıklığı <input name="frequency" value="Yılda 1-2x" /></label>
           <label>Fırsat Skoru (0-100) <input type="number" name="score" min="0" max="100" value="80" /></label>
           <label>İlgili Kişi Adı * <input required name="contactName" placeholder="Örn: Ahmed Al-Saud" /></label>
