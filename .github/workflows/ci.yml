@@ -1,0 +1,25 @@
+name: CI — Portfolio Integrity Check
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Validate static assets and JS syntax
+        run: |
+          test -f index.html
+          test -f styles.css
+          test -f app.js
+          test -f favicon.svg
+          node --check app.js
