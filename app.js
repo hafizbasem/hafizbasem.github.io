@@ -13,7 +13,7 @@ const PROJECTS = [
   },
   {
     name: "windows-agent-control-plane",
-    title: "Windows Agent Control Plane v3.2",
+    title: "Windows Agent Control Plane v3.3",
     category: "ai",
     badge: "AI Control Plane",
     flagship: true,
@@ -25,7 +25,7 @@ const PROJECTS = [
   },
   {
     name: "nexus-llm-workbench",
-    title: "Nexus LLM Workbench v2.0",
+    title: "Nexus LLM Workbench v2.5",
     category: "ai",
     badge: "SSE Streaming & Arena",
     flagship: true,
@@ -37,7 +37,7 @@ const PROJECTS = [
   },
   {
     name: "hydra-quant-engine",
-    title: "Hydra Quant Engine v2.0",
+    title: "Hydra Quant Engine v2.5",
     category: "ai",
     badge: "Quant Backtester & CLI",
     flagship: true,
@@ -60,7 +60,7 @@ const PROJECTS = [
   },
   {
     name: "umrah-market-analytics",
-    title: "Umrah Market Analytics v2.0",
+    title: "Umrah Market Analytics v2.5",
     category: "intel",
     badge: "Market Intel & PWA",
     description:
