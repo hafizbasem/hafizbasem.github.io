@@ -1,55 +1,60 @@
 const PROJECTS = [
   {
     name: "sovereign-winrust-setup",
-    title: "Sovereign WinRust Setup v2.0",
+    title: "Sovereign WinRust Setup",
+    version: "v2.0.0",
     category: "systems",
     badge: "Flagship · Pure-Rust",
     flagship: true,
     description:
       "Zero-format, WinRust-first 100% Pure-Rust Windows 11 transformation with Liquid Glass Dock, Dynamic Island, 120Hz tuning, 1-line bootstrapper & AI-agent playbooks.",
-    stack: ["PowerShell", "Rust", "WinRust", "GitHub Actions", "GitHub Pages"],
+    stack: ["PowerShell", "Rust", "WinRust", "GitHub Actions", "Pages"],
     repo: "https://github.com/hafizbasem/sovereign-winrust-setup",
     live: "https://hafizbasem.github.io/sovereign-winrust-setup/"
   },
   {
-    name: "windows-agent-control-plane",
-    title: "Windows Agent Control Plane v3.3",
-    category: "ai",
-    badge: "AI Control Plane",
-    flagship: true,
-    description:
-      "Zero-dependency Node.js 24 LTS + SQLite WAL multi-machine Windows 11 AI agent control plane with 13-tool MCP 2025-11-25 bridge, DPAPI vault, Runtime Guardian & 119 tests.",
-    stack: ["Node.js 24", "SQLite WAL", "MCP", "DPAPI", "PowerShell"],
-    repo: "https://github.com/hafizbasem/windows-agent-control-plane",
-    live: ""
-  },
-  {
     name: "nexus-llm-workbench",
-    title: "Nexus LLM Workbench v2.5",
+    title: "Nexus LLM Workbench",
+    version: "v3.0.0",
     category: "ai",
-    badge: "SSE Streaming & Arena",
+    badge: "SSE · Arena · Eval Lab",
     flagship: true,
     description:
-      "Strict-TS Next.js 15 + React 19 AI studio featuring true SSE streaming across OpenRouter/xAI/Claude/OpenAI, Side-by-Side Model Arena, live token/cost telemetry, Zero-Key Sandbox & Docker.",
-    stack: ["Next.js 15", "React 19", "TypeScript", "SSE", "Docker"],
+      "Strict-TS Next.js 15 + React 19 AI studio featuring wired Circuit-Breaker Failover SSE streaming, Side-by-Side Arena, Interactive Eval Lab, {{var}} templates, OpenAPI 3.1 & Docker.",
+    stack: ["Next.js 15", "React 19", "TypeScript", "OpenAPI 3.1", "Docker"],
     repo: "https://github.com/hafizbasem/nexus-llm-workbench",
-    live: ""
+    live: "https://hafizbasem.github.io/nexus-llm-workbench/"
   },
   {
     name: "hydra-quant-engine",
-    title: "Hydra Quant Engine v2.5",
+    title: "Hydra Quant Engine",
+    version: "v3.0.0",
     category: "ai",
-    badge: "Quant Backtester & CLI",
+    badge: "Quant · VaR · Stress Lab",
     flagship: true,
     description:
-      "Zero-dependency Python 3.12+ quantitative trading framework: 4 grid strategies (Arithmetic, Geometric, Fibonacci, ATR-Adaptive), 9 indicators, circuit breakers, SVG tearsheets & Strategy Lab UI.",
-    stack: ["Python 3.12", "Backtesting", "Pytest", "Ruff", "Docker"],
+      "Zero-dependency Python 3.12+ quantitative trading engine: 4 grid topologies, Bootstrap Monte Carlo VaR/CVaR, Walk-Forward Optimizer, Risk-Parity Portfolio, Flash Crash Stress Lab & Binance Testnet.",
+    stack: ["Python 3.12", "Monte Carlo", "Walk-Forward", "Pytest", "Docker"],
     repo: "https://github.com/hafizbasem/hydra-quant-engine",
-    live: ""
+    live: "https://hafizbasem.github.io/hydra-quant-engine/"
+  },
+  {
+    name: "windows-agent-control-plane",
+    title: "Windows Agent Control Plane",
+    version: "v3.4.0",
+    category: "ai",
+    badge: "MCP · DPAPI · Guardian",
+    flagship: true,
+    description:
+      "Zero-dependency Node.js 24 LTS + SQLite WAL multi-machine Windows 11 AI agent control plane with 13-tool MCP 2025-11-25 bridge, DPAPI vault, Runtime Guardian & 119 passing tests.",
+    stack: ["Node.js 24", "SQLite WAL", "MCP", "DPAPI", "PowerShell"],
+    repo: "https://github.com/hafizbasem/windows-agent-control-plane",
+    live: "https://hafizbasem.github.io/windows-agent-control-plane/"
   },
   {
     name: "yokdil-fen-atolyesi",
-    title: "YÖKDİL Fen Bilimleri Çalışma Atölyesi",
+    title: "YÖKDİL Science Study Studio",
+    version: "v4.2.0",
     category: "web",
     badge: "Offline-First PWA",
     description:
@@ -60,7 +65,8 @@ const PROJECTS = [
   },
   {
     name: "umrah-market-analytics",
-    title: "Umrah Market Analytics v2.5",
+    title: "Umrah Market Analytics",
+    version: "v2.5.0",
     category: "intel",
     badge: "Market Intel & PWA",
     description:
@@ -72,6 +78,7 @@ const PROJECTS = [
   {
     name: "saudi-residency-program",
     title: "Saudi Residency Program Guide",
+    version: "v2.2.0",
     category: "web",
     badge: "TR / AR / EN PWA",
     description:
@@ -83,6 +90,7 @@ const PROJECTS = [
   {
     name: "royalmice.net",
     title: "Royal MICE Intelligence & Social CRM",
+    version: "v2.5.0",
     category: "intel",
     badge: "B2B Liquid Glass CRM",
     description:
@@ -93,7 +101,8 @@ const PROJECTS = [
   },
   {
     name: "zizo-car-accessories",
-    title: "Zizo Car Accessories Showcase",
+    title: "Zizo Automotive Showcase",
+    version: "v2.2.0",
     category: "web",
     badge: "Thermal Lab & Motion",
     description:
@@ -106,6 +115,7 @@ const PROJECTS = [
 
 let activeCategory = "all";
 let searchQuery = "";
+const liveStars = {};
 
 const grid = document.getElementById("projectGrid");
 const searchInput = document.getElementById("projectSearch");
@@ -128,7 +138,7 @@ function renderProjects() {
     const catOk = activeCategory === "all" || p.category === activeCategory;
     if (!catOk) return false;
     if (!q) return true;
-    const hay = `${p.name} ${p.title} ${p.description} ${p.badge} ${p.stack.join(" ")}`.toLowerCase();
+    const hay = `${p.name} ${p.title} ${p.version} ${p.description} ${p.badge} ${p.stack.join(" ")}`.toLowerCase();
     return hay.includes(q);
   });
 
@@ -138,16 +148,20 @@ function renderProjects() {
   }
 
   grid.innerHTML = filtered
-    .map(
-      (p) => `
+    .map((p) => {
+      const stars = liveStars[p.name];
+      const starBadge = typeof stars === "number" ? `<span class="tag">★ ${stars}</span>` : "";
+      return `
       <article class="card">
         <div>
           <div class="card-top">
             <span class="cat-tag ${p.flagship ? "flagship-tag" : ""}">${escapeHtml(p.badge)}</span>
+            <span class="tag" style="font-family:ui-monospace,Consolas,monospace;color:#7dd3fc;">${escapeHtml(p.version)}</span>
           </div>
           <h3>${escapeHtml(p.title)}</h3>
           <p>${escapeHtml(p.description)}</p>
           <div class="tags">
+            ${starBadge}
             ${p.stack.map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join("")}
           </div>
         </div>
@@ -155,8 +169,8 @@ function renderProjects() {
           <a class="card-link" href="${escapeHtml(p.repo)}" target="_blank" rel="noopener noreferrer">Source Code ↗</a>
           ${p.live ? `<a class="card-link live" href="${escapeHtml(p.live)}" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>` : ""}
         </div>
-      </article>`
-    )
+      </article>`;
+    })
     .join("");
 }
 
@@ -179,5 +193,17 @@ if (searchInput) {
     renderProjects();
   });
 }
+
+// Graceful live GitHub API enrichment (stars count)
+fetch("https://api.github.com/users/hafizbasem/repos?per_page=30")
+  .then((r) => (r.ok ? r.json() : null))
+  .then((repos) => {
+    if (!Array.isArray(repos)) return;
+    repos.forEach((r) => {
+      if (r && r.name) liveStars[r.name] = r.stargazers_count || 0;
+    });
+    renderProjects();
+  })
+  .catch(() => {});
 
 renderProjects();
