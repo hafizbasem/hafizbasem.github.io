@@ -6,21 +6,45 @@ const PROJECTS = [
     badge: "Flagship · Pure-Rust",
     flagship: true,
     description:
-      "Zero-format, WinRust-first 100% Pure-Rust Windows 11 workstation transformation with Liquid Glass Dock, Dynamic Island, 120Hz tuning, and AI-agent playbooks.",
+      "Zero-format, WinRust-first 100% Pure-Rust Windows 11 transformation with Liquid Glass Dock, Dynamic Island, 120Hz tuning, 1-line bootstrapper & AI-agent playbooks.",
     stack: ["PowerShell", "Rust", "WinRust", "GitHub Actions", "GitHub Pages"],
     repo: "https://github.com/hafizbasem/sovereign-winrust-setup",
     live: "https://hafizbasem.github.io/sovereign-winrust-setup/"
   },
   {
-    name: "ajan-altyapi-kiti",
-    title: "Ajan Altyapı Kiti v3.2",
+    name: "windows-agent-control-plane",
+    title: "Windows Agent Control Plane v3.2",
     category: "ai",
     badge: "AI Control Plane",
     flagship: true,
     description:
-      "Zero-dependency Node.js 24 LTS + SQLite WAL multi-machine Windows 11 AI agent control plane with 13-tool MCP 2025-11-25 bridge, DPAPI vault, Guardian & 119 tests.",
+      "Zero-dependency Node.js 24 LTS + SQLite WAL multi-machine Windows 11 AI agent control plane with 13-tool MCP 2025-11-25 bridge, DPAPI vault, Runtime Guardian & 119 tests.",
     stack: ["Node.js 24", "SQLite WAL", "MCP", "DPAPI", "PowerShell"],
-    repo: "https://github.com/hafizbasem/ajan-altyapi-kiti",
+    repo: "https://github.com/hafizbasem/windows-agent-control-plane",
+    live: ""
+  },
+  {
+    name: "nexus-llm-workbench",
+    title: "Nexus LLM Workbench v2.0",
+    category: "ai",
+    badge: "SSE Streaming & Arena",
+    flagship: true,
+    description:
+      "Strict-TS Next.js 15 + React 19 AI studio featuring true SSE streaming across OpenRouter/xAI/Claude/OpenAI, Side-by-Side Model Arena, live token/cost telemetry, Zero-Key Sandbox & Docker.",
+    stack: ["Next.js 15", "React 19", "TypeScript", "SSE", "Docker"],
+    repo: "https://github.com/hafizbasem/nexus-llm-workbench",
+    live: ""
+  },
+  {
+    name: "hydra-quant-engine",
+    title: "Hydra Quant Engine v2.0",
+    category: "ai",
+    badge: "Quant Backtester & CLI",
+    flagship: true,
+    description:
+      "Zero-dependency Python 3.12+ quantitative trading framework: 4 grid strategies (Arithmetic, Geometric, Fibonacci, ATR-Adaptive), 9 indicators, circuit breakers, SVG tearsheets & Strategy Lab UI.",
+    stack: ["Python 3.12", "Backtesting", "Pytest", "Ruff", "Docker"],
+    repo: "https://github.com/hafizbasem/hydra-quant-engine",
     live: ""
   },
   {
@@ -29,10 +53,21 @@ const PROJECTS = [
     category: "web",
     badge: "Offline-First PWA",
     description:
-      "Paper & Ink exam study PWA with 3 independent device shells (Mobile, Tablet, Desktop), 260+ tap-to-gloss science terms, S-Pen scratchpad, and serverless QR sync.",
-    stack: ["Vanilla JS", "PWA", "Service Worker", "Firestore Template"],
+      "Paper & Ink exam study PWA with 3 independent device shells, Pomodoro 25/5 focus timer, SM-2 spaced-repetition flashcards, performance analytics, S-Pen scratchpad & QR sync.",
+    stack: ["Vanilla JS", "PWA", "SM-2", "Service Worker"],
     repo: "https://github.com/hafizbasem/yokdil-fen-atolyesi",
     live: "https://hafizbasem.github.io/yokdil-fen-atolyesi/"
+  },
+  {
+    name: "umrah-market-analytics",
+    title: "Umrah Market Analytics v2.0",
+    category: "intel",
+    badge: "Market Intel & PWA",
+    description:
+      "Standalone RTL Arabic/English market intelligence dashboard with interactive Package Value Calculator, live SVG seasonal price curve, Excel UTF-8 CSV exporter & offline PWA.",
+    stack: ["Vanilla JS", "SVG Charts", "PWA", "RTL/EN"],
+    repo: "https://github.com/hafizbasem/umrah-market-analytics",
+    live: "https://hafizbasem.github.io/umrah-market-analytics/"
   },
   {
     name: "saudi-residency-program",
@@ -40,7 +75,7 @@ const PROJECTS = [
     category: "web",
     badge: "TR / AR / EN PWA",
     description:
-      "Mobile-first trilingual eligibility finder, cost breakdown, and preparation checklist paired with a real-time executive decision portal.",
+      "Mobile-first trilingual eligibility guide featuring a multi-currency (USD/TRY/SAR) Family Budget Simulator, printable summary, timeline tracker & real-time executive portal.",
     stack: ["React 19", "Vite", "PWA", "Firestore"],
     repo: "https://github.com/hafizbasem/saudi-residency-program",
     live: "https://hafizbasem.github.io/saudi-residency-program/"
@@ -51,7 +86,7 @@ const PROJECTS = [
     category: "intel",
     badge: "B2B Liquid Glass CRM",
     description:
-      "Zero-dependency Istanbul conference, trade fair, and corporate gala decision-maker intelligence suite with multi-page views and CI schema validation.",
+      "Zero-dependency Istanbul conference & gala decision-maker CRM featuring global Ctrl+K Command Palette, .ics follow-up calendar invite generator & print-ready executive brief.",
     stack: ["HTML5", "CSS3", "Vanilla JS", "JSON Schema CI"],
     repo: "https://github.com/hafizbasem/royalmice.net",
     live: "https://hafizbasem.github.io/royalmice.net/"
@@ -60,45 +95,12 @@ const PROJECTS = [
     name: "zizo-car-accessories",
     title: "Zizo Car Accessories Showcase",
     category: "web",
-    badge: "Motion & RTL Storefront",
+    badge: "Thermal Lab & Motion",
     description:
-      "Dark-mode RTL Arabic automotive styling & thermal-tint showcase featuring GSAP timelines, Lenis smooth scroll, before/after slider, and interactive booking wizard.",
-    stack: ["React 19", "TypeScript", "Tailwind v4", "GSAP", "Lenis"],
+      "Dark-mode RTL Arabic automotive showcase featuring an interactive 48°C Ceramic Thermal Tint Lab & Package Bundle Estimator, before/after slider, GSAP & Lenis.",
+    stack: ["React 19", "TypeScript", "Tailwind v4", "GSAP", "PWA"],
     repo: "https://github.com/hafizbasem/zizo-car-accessories",
     live: "https://hafizbasem.github.io/zizo-car-accessories/"
-  },
-  {
-    name: "abag-ai-chat",
-    title: "ABAG Multi-Model AI Chat",
-    category: "ai",
-    badge: "Next.js 15 + LLM",
-    description:
-      "Next.js 15 + React 19 + Tailwind CSS v4 conversational AI platform with modular xAI Grok and Anthropic Claude service integrations.",
-    stack: ["Next.js 15", "React 19", "TypeScript", "Tailwind v4"],
-    repo: "https://github.com/hafizbasem/abag-ai-chat",
-    live: ""
-  },
-  {
-    name: "project-hydra-trading-bot",
-    title: "Project Hydra Trading Engine",
-    category: "ai",
-    badge: "Algorithmic Engine",
-    description:
-      "Modular Python AI-assisted crypto grid trading and CoinMarketCap reversal analysis framework built Binance Testnet-first with Pydantic SecretStr config.",
-    stack: ["Python", "Pydantic", "Binance API", "AI Analysis"],
-    repo: "https://github.com/hafizbasem/project-hydra-trading-bot",
-    live: ""
-  },
-  {
-    name: "turkey-umrah-market-research-ar",
-    title: "Turkey Umrah Market Research (2025–2027)",
-    category: "intel",
-    badge: "Market Intelligence",
-    description:
-      "Standalone RTL Arabic market intelligence dashboard and interactive seasonal price calendar analyzing the Turkish Umrah travel market.",
-    stack: ["Vanilla JS", "JSON", "RTL Typography", "GitHub Pages"],
-    repo: "https://github.com/hafizbasem/turkey-umrah-market-research-ar",
-    live: "https://hafizbasem.github.io/turkey-umrah-market-research-ar/"
   }
 ];
 
