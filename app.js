@@ -2,12 +2,12 @@ const PROJECTS = [
   {
     name: "sovereign-winrust-setup",
     title: "Sovereign WinRust Setup",
-    version: "v2.1.0",
+    version: "v2.2.0",
     category: "systems",
     badge: "Flagship · Pure-Rust",
     flagship: true,
     description:
-      "Zero-format, WinRust-first 100% Pure-Rust Windows 11 suite: Liquid Glass Dock, Dynamic Island, 120Hz tuning, Day-2 PATH hygiene & root-purge engine, 1-line bootstrapper & AI playbooks.",
+      "Zero-format, WinRust-first 100% Pure-Rust Windows 11 suite: Liquid Glass Dock, Dynamic Island, 120Hz, Day-2 PATH hygiene, optional ArtCraft Office/PDF suite & AI playbooks.",
     stack: ["PowerShell", "Rust", "WinRust", "GitHub Actions", "Pages"],
     repo: "https://github.com/hafizbasem/sovereign-winrust-setup",
     live: "https://hafizbasem.github.io/sovereign-winrust-setup/"
