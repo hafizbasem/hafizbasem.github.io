@@ -2,15 +2,28 @@ const PROJECTS = [
   {
     name: "sovereign-winrust-setup",
     title: "Sovereign WinRust Setup",
-    version: "v2.2.0",
+    version: "v2.4.0",
     category: "systems",
-    badge: "Flagship · Pure-Rust",
+    badge: "Flagship · Rust + Blood",
     flagship: true,
     description:
-      "Zero-format, WinRust-first 100% Pure-Rust Windows 11 suite: Liquid Glass Dock, Dynamic Island, 120Hz, Day-2 PATH hygiene, optional ArtCraft Office/PDF suite & AI playbooks.",
-    stack: ["PowerShell", "Rust", "WinRust", "GitHub Actions", "Pages"],
+      "Zero-format, WinRust-first Pure-Rust + Blood v0.0.30 Windows 11 suite: Oxid & Caelestia Liquid Glass Dock, Dynamic Island, 120Hz, SHA-256 verified mods, caps:[] Blood formal policy verifier, single-binary blood-browser MCP & optional ArtCraft Office.",
+    stack: ["PowerShell", "Rust", "Blood 0.0.30", "WinRust", "GitHub Actions"],
     repo: "https://github.com/hafizbasem/sovereign-winrust-setup",
     live: "https://hafizbasem.github.io/sovereign-winrust-setup/"
+  },
+  {
+    name: "opencode-ecosystem",
+    title: "OpenCode Computer-Use Ecosystem",
+    version: "v19.0.0",
+    category: "systems",
+    badge: "43 Rust Crates · 15 Blood",
+    flagship: true,
+    description:
+      "Full-stack autonomous computer-use engineering suite: 43 Rust crates, 15 Blood formal packages (49/49 VM tests), 88 native MCP tools, 20 agents, 62 skills & 0-CAPTCHA SearXNG Hydra.",
+    stack: ["Rust", "Blood", "MCP", "AI Agents", "SearXNG"],
+    repo: "https://github.com/hafizbasem/opencode-ecosystem",
+    live: ""
   },
   {
     name: "nexus-llm-workbench",
@@ -110,6 +123,18 @@ const PROJECTS = [
     stack: ["React 19", "TypeScript", "Tailwind v4", "GSAP", "PWA"],
     repo: "https://github.com/hafizbasem/zizo-car-accessories",
     live: "https://hafizbasem.github.io/zizo-car-accessories/"
+  },
+  {
+    name: "adham-ai-offers",
+    title: "Adham AI Offers Archive",
+    version: "v1.0.0",
+    category: "intel",
+    badge: "RTL Arabic Mobile PWA",
+    description:
+      "Mobile-first RTL Arabic Umrah & Hajj offers archive PWA with instant category filtering, shareable package cards & offline caching.",
+    stack: ["HTML5", "CSS3", "Vanilla JS", "RTL PWA"],
+    repo: "https://github.com/hafizbasem/adham-ai-offers",
+    live: ""
   }
 ];
 
